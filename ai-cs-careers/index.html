@@ -1,0 +1,1070 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 时代的计算机专业：就业前景与职业规划 | CS in the Age of AI: Outlook &amp; Career Planning</title>
+<meta name="description" content="面向美国计算机专业在校生：AI 对软件工程就业的影响、2030/2035 情景预测与职业规划工具。For US CS students: how AI is reshaping software jobs, 2030/2035 scenarios, and a career-planning tool.">
+<meta property="og:title" content="AI 时代的计算机专业 · CS in the Age of AI">
+<meta property="og:description" content="数据、情景预测与职业规划 · Data, scenarios and career planning for CS students">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23257de0'/%3E%3Cpath d='M8 21l5-5-5-5M15 22h9' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  color-scheme: light;
+  --page:#f6f6f4; --surface:#ffffff; --surface-2:#f2f2ef;
+  --ink:#191919; --ink-2:#5f5f5f; --ink-3:#8a8a8a;
+  --grid:#e7e7e7; --axis:#c2c2c2; --ring:rgba(11,11,11,.10);
+  --s1:#257de0; --s2:#f47230;
+  --pos:#257de0; --neg:#ec4647;
+  --o1:#84b9f3; --o2:#338ced; --o3:#1b64be; --o4:#0e3d7e;
+  --o1-ink:#0b0b0b;
+  --wash:rgba(37,125,224,.10); --wash-2:rgba(37,125,224,.22);
+  --accent:#1b64be; --accent-bg:#e8f1fc;
+  --fact:#0f6b2e; --fact-bg:#e3f4e8;
+  --inf:#1757ac; --inf-bg:#e6effb;
+  --op:#8a4b00; --op-bg:#fbefdd;
+  --warn-bg:#fff6e5; --warn-bd:#f2c56b;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --page:#0f0f0f; --surface:#191919; --surface-2:#222222;
+    --ink:#efefef; --ink-2:#a8a8a8; --ink-3:#808080;
+    --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+    --s1:#338ced; --s2:#e76624;
+    --pos:#338ced; --neg:#eb6263;
+    --o1:#9dc8f7; --o2:#519ced; --o3:#257de0; --o4:#1757ac;
+    --o1-ink:#0b0b0b;
+    --wash:rgba(51,140,237,.14); --wash-2:rgba(51,140,237,.30);
+    --accent:#84b9f3; --accent-bg:#14263d;
+    --fact:#7fd98f; --fact-bg:#173322;
+    --inf:#9dc8f7; --inf-bg:#16273d;
+    --op:#f3b86a; --op-bg:#3a2a14;
+    --warn-bg:#2d2412; --warn-bd:#7a5a1d;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+html[data-lang="zh"] .en{display:none!important}
+html[data-lang="en"] .zh{display:none!important}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--grid)}
+.topbar{display:flex;align-items:center;gap:12px;height:54px}
+.brand{font-weight:650;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.lang{display:inline-flex;border:1px solid var(--axis);border-radius:999px;overflow:hidden;flex:none}
+.lang button{all:unset;cursor:pointer;padding:5px 12px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.lang button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+nav.toc{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;text-decoration:none;font-size:13px;color:var(--ink-2);padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--grid)}
+nav.toc a:hover{color:var(--ink);border-color:var(--axis)}
+.hero{padding:36px 0 8px}
+.hero h1{font-size:clamp(26px,5.2vw,40px);line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+.hero .sub{color:var(--ink-2);margin:0 0 6px;font-size:clamp(15px,2.4vw,17px)}
+.meta{font-size:13px;color:var(--ink-3)}
+section{padding:28px 0 6px}
+h2{font-size:clamp(21px,3.6vw,27px);line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+h2 .num{color:var(--accent);margin-right:8px;font-variant-numeric:tabular-nums}
+h3{font-size:18px;margin:22px 0 8px}
+.lede{color:var(--ink-2);margin:0 0 16px}
+.card{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--ring);padding:18px}
+.card + .card{margin-top:14px}
+.tldr{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tldr li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.tldr .n{width:26px;height:26px;border-radius:50%;background:var(--accent-bg);color:var(--accent);font-weight:700;font-size:14px;display:grid;place-items:center}
+.tldr b{font-weight:650}
+.tag{display:inline-block;font-size:11.5px;font-weight:650;line-height:1;padding:4px 7px;border-radius:6px;vertical-align:2px;margin-left:4px;white-space:nowrap}
+.tag.fact{color:var(--fact);background:var(--fact-bg)}
+.tag.inf{color:var(--inf);background:var(--inf-bg)}
+.tag.op{color:var(--op);background:var(--op-bg)}
+.legend-tags{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--ink-2);margin:12px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.tile .lab{font-size:13px;color:var(--ink-2);line-height:1.4}
+.tile .val{font-size:30px;font-weight:650;line-height:1.15;margin:6px 0 4px}
+.tile .val small{font-size:15px;font-weight:600;color:var(--ink-2)}
+.tile .foot{font-size:12px;color:var(--ink-3);line-height:1.45}
+figure.chart{margin:16px 0 0;background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:16px 16px 10px;box-shadow:var(--shadow)}
+figure.chart figcaption .t{font-weight:650;font-size:16px}
+figure.chart figcaption .s{font-size:13px;color:var(--ink-2);margin-top:2px}
+.plot{position:relative;margin-top:10px;width:100%}
+.plot svg{display:block;width:100%;height:auto;overflow:visible}
+.plot svg text{fill:var(--ink-2);font-size:12px;font-family:inherit}
+.plot svg text.strong{fill:var(--ink);font-weight:650}
+.plot svg text.in-light{fill:#ffffff;font-weight:650}
+.plot svg text.in-dark{fill:#0b0b0b;font-weight:650}
+.plot svg .hit{fill:transparent;cursor:pointer;outline:none}
+.plot svg .hit:focus-visible{stroke:var(--accent);stroke-width:2}
+.plot svg .mark{transition:opacity .12s}
+.plot svg g.hover .mark{opacity:.82}
+.chart-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2);margin-top:8px}
+.chart-legend span.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.chart-legend span.ln{display:inline-block;width:16px;height:2px;border-radius:2px;vertical-align:4px;margin-right:6px}
+details.tbl{margin-top:8px;font-size:13px}
+details.tbl summary{cursor:pointer;color:var(--ink-2);width:max-content}
+details.tbl table{border-collapse:collapse;width:100%;margin-top:6px;font-variant-numeric:tabular-nums}
+details.tbl th,details.tbl td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid)}
+details.tbl th{color:var(--ink-2);font-weight:600}
+.src{font-size:12px;color:var(--ink-3);margin:8px 0 0;line-height:1.5}
+.src a{color:var(--ink-3)}
+.note{background:var(--warn-bg);border:1px solid var(--warn-bd);border-radius:12px;padding:12px 14px;font-size:14.5px;margin-top:14px}
+.grid2{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:760px){.grid2{grid-template-columns:1fr 1fr}}
+table.data{border-collapse:collapse;width:100%;font-size:14.5px}
+table.data th,table.data td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--grid)}
+table.data th{font-size:13px;color:var(--ink-2);font-weight:600}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.verdict{display:inline-block;font-size:12px;font-weight:650;padding:3px 8px;border-radius:6px;white-space:nowrap}
+.v-ok{color:var(--fact);background:var(--fact-bg)}
+.v-part{color:var(--inf);background:var(--inf-bg)}
+.v-fix{color:var(--op);background:var(--op-bg)}
+.gates{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:760px){.gates{grid-template-columns:repeat(3,1fr)}}
+.gate{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:16px;box-shadow:var(--shadow);position:relative}
+.gate .when{font-size:12.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em}
+.gate h4{margin:4px 0 8px;font-size:17px}
+.gate p{margin:0 0 8px;font-size:14.5px}
+.pill{display:inline-block;font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px}
+.pill.clear{background:var(--fact-bg);color:var(--fact)}
+.pill.unclear{background:var(--op-bg);color:var(--op)}
+.pos-cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.pos{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.pos .ic{width:36px;height:36px;border-radius:10px;background:var(--accent-bg);color:var(--accent);display:grid;place-items:center;font-weight:700;margin-bottom:8px}
+.pos h4{margin:0 0 6px;font-size:16px}
+.pos p{margin:0;font-size:14px;color:var(--ink-2)}
+.roadmap{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:760px){.roadmap{grid-template-columns:1fr 1fr}}
+.stage{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.stage h4{margin:0 0 2px;font-size:16px}
+.stage .goal{font-size:13.5px;color:var(--ink-2);margin:0 0 8px}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{margin:0}
+.checklist label{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;padding:6px 0;cursor:pointer;font-size:14.5px;line-height:1.5}
+.checklist input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
+.checklist input:checked + span{color:var(--ink-3);text-decoration:line-through}
+.progress{height:6px;border-radius:6px;background:var(--surface-2);overflow:hidden;margin:4px 0 10px}
+.progress > i{display:block;height:100%;background:var(--accent);border-radius:6px;width:0;transition:width .2s}
+.planner .row{margin:6px 0 14px}
+.planner .lab{font-size:13.5px;font-weight:650;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{all:unset;cursor:pointer;font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid var(--axis);color:var(--ink);background:var(--surface);line-height:1.3}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.plan-out{border-top:1px solid var(--grid);padding-top:12px;margin-top:4px}
+.plan-out h4{margin:10px 0 4px;font-size:15px}
+.plan-out .empty{color:var(--ink-3);font-size:14px}
+.btn{all:unset;cursor:pointer;font-size:13px;color:var(--ink-2);border:1px solid var(--axis);border-radius:8px;padding:5px 10px}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.two-col{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:760px){.two-col{grid-template-columns:1fr 1fr}}
+ul.tight{margin:6px 0 0;padding-left:20px}
+ul.tight li{margin:4px 0}
+.signals td:first-child{white-space:nowrap}
+.arrow-up{color:var(--fact);font-weight:700}
+.arrow-down{color:var(--neg);font-weight:700}
+footer{padding:34px 0 60px;color:var(--ink-2);font-size:13.5px}
+footer ol{padding-left:20px;margin:6px 0}
+footer li{margin:3px 0;word-break:break-word}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--ring);box-shadow:0 6px 24px rgba(0,0,0,.16);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.45;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .1s,transform .1s}
+#tip.on{opacity:1;transform:none}
+#tip .tt-title{color:var(--ink-2);font-size:12px;margin-bottom:4px}
+#tip .tt-row{display:flex;align-items:center;gap:8px}
+#tip .tt-key{width:12px;height:2px;border-radius:2px;flex:none}
+#tip strong{font-size:14px}
+#tip .tt-name{color:var(--ink-2)}
+#tip .tt-note{color:var(--ink-2);font-size:12px;margin-top:4px}
+@media print{header.top{position:static}nav.toc{display:none}}
+</style>
+</head>
+<body>
+<div id="tip" role="status" aria-live="polite"></div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="zh">AI 时代的计算机专业</span><span class="en">CS in the Age of AI</span></div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <nav class="toc" aria-label="Contents">
+      <a href="#tldr"><span class="zh">要点</span><span class="en">Key points</span></a>
+      <a href="#now"><span class="zh">现状数据</span><span class="en">The data</span></a>
+      <a href="#pipeline"><span class="zh">入学与实习</span><span class="en">Enrollment &amp; internships</span></a>
+      <a href="#ai"><span class="zh">AI 能力</span><span class="en">AI capability</span></a>
+      <a href="#views"><span class="zh">常见观点检验</span><span class="en">Claims checked</span></a>
+      <a href="#gates"><span class="zh">三道门</span><span class="en">Three gates</span></a>
+      <a href="#scenarios"><span class="zh">情景预测</span><span class="en">Scenarios</span></a>
+      <a href="#plan"><span class="zh">职业规划</span><span class="en">Career plan</span></a>
+      <a href="#signals"><span class="zh">关注信号</span><span class="en">Signals</span></a>
+      <a href="#sources"><span class="zh">来源</span><span class="en">Sources</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<div class="hero">
+  <h1><span class="zh">AI 时代的计算机专业：<br>给在校生的就业前景与职业规划</span><span class="en">Computer Science in the Age of AI:<br>Job Outlook &amp; Career Planning for Students</span></h1>
+  <p class="sub"><span class="zh">面向美国计算机专业在校生，尤其是 2029 年前后毕业、职业跨度 30–40 年的同学。</span><span class="en">For US computer science students — especially those graduating around 2029 with a 30–40 year career ahead.</span></p>
+  <p class="meta"><span class="zh">数据截至 2026 年 12 月 · 每条结论都标注了类型与置信度</span><span class="en">Data as of December 2026 · Every claim is labeled by type and confidence</span></p>
+</div>
+
+<!-- ============ TL;DR ============ -->
+<section id="tldr">
+  <h2><span class="zh">先看结论</span><span class="en">The short version</span></h2>
+  <ol class="tldr">
+    <li><span class="n">1</span><div><span class="zh"><b>入门岗位的萎缩是结构性的，不是周期性的。</b>2024–25 年美联储已累计降息 1.75 个百分点，新人招聘没有回来；软件岗位的回升主要集中在资深和 AI 相关职位。<span class="tag inf">推断 · 约 80%</span></span><span class="en"><b>The entry-level squeeze is structural, not cyclical.</b> The Fed cut rates by 1.75 points in 2024–25 and junior hiring did not come back; the rebound in software postings is mostly senior and AI-titled roles. <span class="tag inf">Inference · ~80%</span></span></div></li>
+    <li><span class="n">2</span><div><span class="zh"><b>软件工程师总量目前还没下降，但这对 2029 届几乎没有参考意义。</b>你们要到 2035–2040 年才会竞争资深位置，那时面对的是强得多的 AI。<span class="tag inf">推断</span></span><span class="en"><b>Total software-engineering employment has not fallen yet — but that says little about the class of 2029.</b> You will compete for senior roles around 2035–2040, against far stronger AI. <span class="tag inf">Inference</span></span></div></li>
+    <li><span class="n">3</span><div><span class="zh"><b>主情景：到 2035 年，美国软件工程岗位比 2025 年少约 25–30%，入门岗位降幅可能超过一半。</b>到 2035 年"接近归零"的概率低于 5%，但在 30–40 年的尺度上，这是一个真实的可能。<span class="tag op">意见 · 中等置信</span></span><span class="en"><b>Base case: by 2035, US software-engineering jobs are ~25–30% below 2025, with entry-level roles down by half or more.</b> "Near zero" by 2035 is under 5% likely — but over 30–40 years it is a real possibility. <span class="tag op">Opinion · medium confidence</span></span></div></li>
+    <li><span class="n">4</span><div><span class="zh"><b>CS 入学人数在下降，但缓解不了 2029 届的竞争。</b>入学减少要到 2030 年以后才会体现在毕业生数量上。<span class="tag fact">事实 + 推断</span></span><span class="en"><b>CS enrollment is falling, but that won't ease competition for the class of 2029.</b> Smaller entering classes only show up as fewer graduates after 2030. <span class="tag fact">Fact + inference</span></span></div></li>
+    <li><span class="n">5</span><div><span class="zh"><b>CS 学位作为"软件工程师职业阶梯入场券"的价值在下降；作为"在任何领域指挥和检验 AI 的能力"的价值仍在。</b><span class="tag op">意见</span></span><span class="en"><b>A CS degree is losing value as a ticket onto the software-engineer career ladder, but keeps value as the skill to direct and check AI in any field.</b> <span class="tag op">Opinion</span></span></div></li>
+    <li><span class="n">6</span><div><span class="zh"><b>规划的核心：用 AI 把 10 年的成长压缩到 5 年，并尽早向四类仍需要人的位置靠拢：</b>为结果负责、领域判断、所有者（客户、渠道、资本）、物理世界。<span class="tag op">意见</span></span><span class="en"><b>The planning core: use AI to compress 10 years of growth into 5, and move early toward four kinds of positions that still need people:</b> accountability, domain judgment, ownership (customers, distribution, capital), and the physical world. <span class="tag op">Opinion</span></span></div></li>
+  </ol>
+  <div class="legend-tags">
+    <span><span class="tag fact" style="margin:0 6px 0 0">事实 Fact</span><span class="zh">有一手来源</span><span class="en">primary source</span></span>
+    <span><span class="tag inf" style="margin:0 6px 0 0">推断 Inference</span><span class="zh">由数据推出</span><span class="en">reasoned from data</span></span>
+    <span><span class="tag op" style="margin:0 6px 0 0">意见 Opinion</span><span class="zh">判断，可能出错</span><span class="en">judgment, could be wrong</span></span>
+  </div>
+</section>
+
+<!-- ============ NOW ============ -->
+<section id="now">
+  <h2><span class="num">01</span><span class="zh">现在的数据</span><span class="en">Where things stand</span></h2>
+  <p class="lede"><span class="zh">困境是真实的，但量级是"每年几万人找不到对口工作"，不是"整个专业失业"。</span><span class="en">The pain is real, but its scale is "tens of thousands a year can't find a matching job", not "the whole major is unemployed".</span></p>
+
+  <div class="tiles">
+    <div class="tile"><div class="lab"><span class="zh">CS 应届生失业率（22–27 岁）</span><span class="en">CS recent-grad unemployment (ages 22–27)</span></div><div class="val">7.0%</div><div class="foot"><span class="zh">计算机工程 7.8%。纽约联储，2024 年数据</span><span class="en">Computer engineering 7.8%. NY Fed, 2024 data</span></div></div>
+    <div class="tile"><div class="lab"><span class="zh">CS 应届生不充分就业率</span><span class="en">CS recent-grad underemployment</span></div><div class="val">19%</div><div class="foot"><span class="zh">全体应届生约 42%：找到工作的 CS 毕业生多数是对口岗位</span><span class="en">vs ~42% for all recent grads: CS grads who land jobs mostly land degree-level ones</span></div></div>
+    <div class="tile"><div class="lab"><span class="zh">CS 本科起薪（2026 届预测）</span><span class="en">CS bachelor's starting salary (Class of 2026)</span></div><div class="val">$81.5K</div><div class="foot"><span class="zh">同比 +6.9%，各专业最高。NACE。市场调整的是录用人数，不是薪资</span><span class="en">+6.9%, highest of all majors. NACE. The market is cutting headcount, not pay</span></div></div>
+    <div class="tile"><div class="lab"><span class="zh">美国软件开发者在岗人数</span><span class="en">US software developers employed</span></div><div class="val"><span class="zh">172<small> 万</small></span><span class="en">1.72M</span></div><div class="foot"><span class="zh">2025 年；加上 QA/测试约 190 万。BLS 预测 2025–35 年 +10%（上一版是 +15%）</span><span class="en">2025; ~1.9M incl. QA/testers. BLS projects +10% for 2025–35 (down from +15% a year earlier)</span></div></div>
+  </div>
+
+  <figure class="chart" id="c-indeed">
+    <figcaption><div class="t"><span class="zh">软件开发岗位发布量：2022 年泡沫、2025 年见底、2026 年回升</span><span class="en">Software development job postings: 2022 bubble, 2025 trough, 2026 recovery</span></div><div class="s"><span class="zh">Indeed 指数，2020 年 2 月 1 日 = 100。只连接有来源的时点</span><span class="en">Indeed index, Feb 1, 2020 = 100. Only sourced data points are connected</span></div></figcaption>
+    <div class="plot"></div>
+    <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+    <p class="src"><span class="zh">来源：Indeed Hiring Lab、FRED（IHLIDXUSTPSOFTDEVE）、圣路易斯联储。2022 年 2 月的峰值只知道"翻倍以上"，按约 200 画出。Indeed 指出：从峰值到 2025 年 7 月的净下降里，近一半发生在 ChatGPT 发布之前。</span><span class="en">Sources: Indeed Hiring Lab, FRED (IHLIDXUSTPSOFTDEVE), St. Louis Fed. The Feb 2022 peak is only known as "more than doubled" and is drawn at ~200. Indeed notes nearly half of the net decline from peak to July 2025 happened before ChatGPT's release.</span></p>
+  </figure>
+
+  <div class="note"><span class="zh"><b>"四年下降 40%"这个说法准确吗？</b>换个基准，结论差别很大。以 2022 年为基准，大约就是这个量级；以疫情前为基准，2025 年 5 月最低时低约 39%，到 2026 年 10 月只低约 19%。但这一轮回升里，<b>71% 的增量来自资深岗位，37% 来自标题带 AI 的岗位</b>，新人几乎没有分到。</span><span class="en"><b>Is "down 40% in four years" accurate?</b> It depends heavily on the baseline. Against 2022, roughly yes. Against pre-pandemic, postings were ~39% lower at the May 2025 low and only ~19% lower by October 2026. But <b>71% of the recent increase came from senior roles and 37% from AI-titled roles</b> — newcomers got almost none of it.</span></div>
+
+  <div class="grid2">
+    <figure class="chart" id="c-canaries">
+      <figcaption><div class="t"><span class="zh">年轻人先受冲击</span><span class="en">Young workers are hit first</span></div><div class="s"><span class="zh">22–25 岁就业变化，2022 年 11 月 → 2026 年 6 月</span><span class="en">Employment change for ages 22–25, Nov 2022 → Jun 2026</span></div></figcaption>
+      <div class="plot"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">斯坦福数字经济实验室 "Canaries in the Coal Mine?"（2026 年 8 月版，ADP 薪资数据）。软件开发者一项来自 2025 年版本（较 2022 年底峰值）。同期年长员工的就业仍在增长。</span><span class="en">Stanford Digital Economy Lab, "Canaries in the Coal Mine?" (Aug 2026 version, ADP payroll data). The software-developer bar is from the 2025 version (vs the late-2022 peak). Older workers' employment kept growing over the same period.</span></p>
+    </figure>
+    <figure class="chart" id="c-agri">
+      <figcaption><div class="t"><span class="zh">参照：农业机械化用了一个世纪</span><span class="en">For reference: farm mechanization took a century</span></div><div class="s"><span class="zh">农业就业占美国全部劳动力的比例</span><span class="en">Agriculture's share of the US workforce</span></div></figcaption>
+      <div class="plot"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">USDA ERS。农业的调整主要靠"下一代不再进入"，而不是大规模裁员。今天软件业被挤压的也是进入者，也就是在校生。</span><span class="en">USDA ERS. Agriculture adjusted mainly because the next generation didn't enter, not through mass layoffs. Software is squeezing entrants today too — that is, current students.</span></p>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PIPELINE ============ -->
+<section id="pipeline">
+  <h2><span class="num">02</span><span class="zh">入学人数与实习</span><span class="en">Enrollment and internships</span></h2>
+  <p class="lede"><span class="zh">学生已经在用脚投票，但毕业生数量要到 2030 年以后才会明显减少。实习的竞争已经激烈了一倍。</span><span class="en">Students are voting with their feet, but graduate counts won't shrink noticeably until after 2030. Internship competition has already roughly doubled.</span></p>
+  <div class="grid2">
+    <figure class="chart" id="c-enroll">
+      <figcaption><div class="t"><span class="zh">计算机与信息科学在读人数，同比变化</span><span class="en">Computer &amp; information science enrollment, year over year</span></div><div class="s"><span class="zh">全国学生信息交换中心（NSC）；2026 年秋为初步数据</span><span class="en">National Student Clearinghouse; Fall 2026 is preliminary</span></div></figcaption>
+      <div class="plot"></div>
+      <div class="chart-legend" data-legend="enroll"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">同期美国高校总入学人数 +1.0%。CRA Taulbee 调查：2025 年新入学本科生 −12.9%，但毕业人数创下 41,858 的新高。</span><span class="en">Total US postsecondary enrollment rose 1.0% in the same period. CRA Taulbee: new bachelor's enrollment −12.9% in 2025, while completions hit a record 41,858.</span></p>
+    </figure>
+    <figure class="chart" id="c-intern">
+      <figcaption><div class="t"><span class="zh">每个实习岗位的平均申请人数</span><span class="en">Average applicants per internship listing</span></div><div class="s"><span class="zh">Handshake 平台</span><span class="en">Handshake</span></div></figcaption>
+      <div class="plot"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">Handshake：科技类实习发布自 2023 年以来 −30%，同期申请量 +7%。Indeed：全行业实习岗位同比 −11%。</span><span class="en">Handshake: tech internship postings −30% since 2023 while applications rose 7%. Indeed: internships across all industries −11% year over year.</span></p>
+    </figure>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <b><span class="zh">时间差：为什么入学下降救不了 2029 届</span><span class="en">The lag: why falling enrollment won't rescue the class of 2029</span></b>
+    <ul class="tight">
+      <li><span class="zh">2029 届是 2025 年秋入学的那一批，人数只比峰值低约 8%。</span><span class="en">The class of 2029 entered in Fall 2025, only ~8% below peak.</span></li>
+      <li><span class="zh">每年新进入软件行业的人（本科、硕士、相邻专业）在 15 万以上，年职位空缺只有约 11.5–13 万（包括资深人员跳槽）。在 AI 出现之前，入门岗位就已经供大于求。</span><span class="en">150K+ new entrants a year (bachelor's, master's, adjacent majors) vs ~115–130K total openings a year, including experienced hires. Entry-level supply already exceeded demand before AI.</span></li>
+      <li><span class="zh">入学连续两年下降（约 −8%、−12%），要到 2030 年前后才明显体现在毕业生数量上。<span class="tag inf">推断</span></span><span class="en">Two years of enrollment declines (about −8%, then −12%) reach graduation counts only around 2030. <span class="tag inf">Inference</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ AI ============ -->
+<section id="ai">
+  <h2><span class="num">03</span><span class="zh">AI 能力：为什么变化会突然跳变</span><span class="en">AI capability: why change comes in jumps</span></h2>
+  <p class="lede"><span class="zh">能力上限每 4–7 个月翻一倍。但就业调整的速度取决于企业采用、组织重组和自然流失，所以比模型迭代慢。这段时间差是整个预测里最关键的变量。</span><span class="en">The capability frontier doubles every 4–7 months. But jobs adjust at the speed of adoption, reorganization and attrition, which is slower than model releases. That lag is the most important variable in any forecast.</span></p>
+  <div class="grid2">
+    <figure class="chart" id="c-code">
+      <figcaption><div class="t"><span class="zh">Google 新代码中由 AI 生成的比例</span><span class="en">Share of Google's new code generated by AI</span></div><div class="s"><span class="zh">公司自报数据</span><span class="en">Company-reported</span></div></figcaption>
+      <div class="plot"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">Alphabet CEO 的公开表态。Anthropic 称公司整体在 70–90% 之间。都是新代码的比例，不是整个代码库。</span><span class="en">Alphabet CEO statements. Anthropic says 70–90% company-wide. These are shares of new code, not whole codebases.</span></p>
+    </figure>
+    <figure class="chart" id="c-reliab">
+      <figcaption><div class="t"><span class="zh">临界点的机制：可靠性连乘</span><span class="en">The tipping-point mechanism: reliability compounds</span></div><div class="s"><span class="zh">一个 20 步任务的端到端成功率，随单步成功率变化</span><span class="en">End-to-end success of a 20-step task vs per-step reliability</span></div></figcaption>
+      <div class="plot"></div>
+      <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+      <p class="src"><span class="zh">数学推算：单步成功率的 20 次方。单步从 95% 提到 99%，看起来是小改进，端到端却从"多半失败、要人盯"变成"基本能交付"。</span><span class="en">Arithmetic: per-step rate to the 20th power. Going from 95% to 99% per step looks minor, but end to end it turns "usually fails, needs a human" into "mostly ships".</span></p>
+    </figure>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <span class="zh"><b>METR 时间跨度：</b>AI 能以 50% 成功率独立完成的任务，对应的人类耗时，2023 年以后约每 4.3 个月翻一倍。头部模型至少能完成 16 小时量级的任务；有报道称已到约 40 小时，但误差范围很大，METR 自己也说 16 小时以上的测量不可靠。<span class="tag fact">事实</span> 按这个速度，未来十年 AI 的能力不太可能停在"能做初级、做不了资深"的位置。<span class="tag inf">推断</span></span>
+    <span class="en"><b>METR time horizons:</b> the length (in human time) of tasks AI can finish with 50% success has doubled roughly every 4.3 months since 2023. Top models handle at least ~16-hour tasks; reports of ~40 hours have huge error bars, and METR itself calls measurements above 16 hours unreliable. <span class="tag fact">Fact</span> At this pace, capability is unlikely to stall at "can do junior work but not senior work" over the next decade. <span class="tag inf">Inference</span></span>
+  </div>
+</section>
+
+<!-- ============ VIEWS ============ -->
+<section id="views">
+  <h2><span class="num">04</span><span class="zh">常见观点检验</span><span class="en">Common claims, checked</span></h2>
+  <p class="lede"><span class="zh">只指出实质性的事实或逻辑问题。</span><span class="en">Only substantive factual or logical issues are flagged.</span></p>
+  <div class="card tscroll">
+    <table class="data">
+      <thead><tr><th><span class="zh">观点</span><span class="en">Claim</span></th><th><span class="zh">判断</span><span class="en">Verdict</span></th><th><span class="zh">要点</span><span class="en">Key point</span></th></tr></thead>
+      <tbody>
+        <tr><td><span class="zh">编码是 AI 强项，软件岗位会持续减少</span><span class="en">AI excels at coding, so software jobs will keep shrinking</span></td><td><span class="verdict v-part"><span class="zh">方向对</span><span class="en">Direction right</span></span></td><td><span class="zh">目前只在入门层面被数据证实；从"同样的活需要更少人"推不出"岗位减少"，中间还隔着需求弹性。</span><span class="en">Confirmed so far only at entry level. "Fewer people per task" doesn't imply "fewer jobs" without accounting for demand elasticity.</span></td></tr>
+        <tr><td><span class="zh">agent 和机器人是大势所趋</span><span class="en">Agents and robots are the future</span></td><td><span class="verdict v-ok"><span class="zh">成立</span><span class="en">Holds</span></span></td><td><span class="zh">对软件岗位数量起作用的是 agent；机器人受物理约束，铺开要慢一个量级。</span><span class="en">Agents drive software headcount; robots are bound by physical constraints and spread an order of magnitude slower.</span></td></tr>
+        <tr><td><span class="zh">编译器、云服务这些历史类比不适用</span><span class="en">Compilers and cloud are poor analogies</span></td><td><span class="verdict v-ok"><span class="zh">成立</span><span class="en">Holds</span></span></td><td><span class="zh">编译器自动化的是"想清楚的设计 → 代码"；AI 自动化的是"意图 → 实现"，并在向"意图本身"推进。</span><span class="en">Compilers automated "finished design → code". AI automates "intent → implementation" and is moving into intent itself.</span></td></tr>
+        <tr><td><span class="zh">软件需求没有饱和点，但新增需求也会由 AI 满足</span><span class="en">Software demand is unlimited, but AI will meet the new demand</span></td><td><span class="verdict v-fix"><span class="zh">论证循环</span><span class="en">Circular</span></span></td><td><span class="zh">这一点实际上已经假设"人不再是任何环节的瓶颈"。只要还剩一个必须由人做的环节，需求暴增就会放大对这个环节的需求。关键在于剩下的人类环节有多"厚"。</span><span class="en">This assumes humans are no longer a bottleneck anywhere — which is what needs proving. If any human step remains, more demand raises demand for that step. The question is how "thick" the remaining human layer is.</span></td></tr>
+        <tr><td><span class="zh">像农业机械化一样，岗位最终接近归零</span><span class="en">Like farm mechanization, jobs will approach zero</span></td><td><span class="verdict v-fix"><span class="zh">结论可能对，机制不同</span><span class="en">Maybe right, wrong mechanism</span></span></td><td><span class="zh">农业劳动力下降，是因为食品需求缺乏弹性；软件需求弹性高，能把它推向归零的只有"完全替代"。不过农业有一点对在校生很关键：调整是靠下一代不再进入完成的。</span><span class="en">Farm jobs fell because food demand is inelastic; software demand is elastic, so only full substitution could drive it to zero. One lesson does apply to students: farming adjusted through the next generation not entering.</span></td></tr>
+        <tr><td><span class="zh">入学下降赶不上 AI 迭代</span><span class="en">Falling enrollment can't keep up with AI</span></td><td><span class="verdict v-part"><span class="zh">基本成立</span><span class="en">Mostly holds</span></span></td><td><span class="zh">供给调整有 4 年时滞；但就业调整的速度由企业采用决定，不是由"几个月一次的模型发布"决定。</span><span class="en">Supply adjusts with a 4-year lag. But job markets move at the speed of adoption, not at the speed of model releases.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ GATES ============ -->
+<section id="gates">
+  <h2><span class="num">05</span><span class="zh">2029 届要过的三道门</span><span class="en">Three gates for the class of 2029</span></h2>
+  <p class="lede"><span class="zh">今天资深岗位的数据对你们几乎没有参考价值。你们 2035–2040 年才会成为资深人员，那时的"资深"面对的是另一个 AI。</span><span class="en">Today's data on senior roles tells you very little. You'll reach senior level around 2035–2040, facing a different AI entirely.</span></p>
+  <div class="gates">
+    <div class="gate"><div class="when">2029</div><h4><span class="zh">① 进门：第一份工作</span><span class="en">① Getting in: the first job</span></h4><p><span class="zh">明显变难，而且是结构性的。实习竞争已经翻倍。</span><span class="en">Clearly harder, and structurally so. Internship competition has already doubled.</span></p><span class="pill clear"><span class="zh">清楚</span><span class="en">Clear</span></span></div>
+    <div class="gate"><div class="when">2029–2035</div><h4><span class="zh">② 爬梯子：初级到中级</span><span class="en">② Climbing: junior to mid</span></h4><p><span class="zh">最关键、也最不确定。几年不招新人会导致中级断档，挤进门的人可能因此更值钱；但中级工作（拆任务、跨模块实现、排查问题）恰好是下一批越过自动化临界点的类型。<span class="tag op">意见：后者更强</span></span><span class="en">The most critical and least certain. Years of not hiring juniors creates a mid-level gap that could reward those who got in — but mid-level work (breaking down tasks, cross-module work, debugging) is exactly the next batch to cross the automation threshold. <span class="tag op">Opinion: the latter wins</span></span></p><span class="pill unclear"><span class="zh">不清楚</span><span class="en">Unclear</span></span></div>
+    <div class="gate"><div class="when">2035–2060</div><h4><span class="zh">③ 站稳：资深、负责人或所有者</span><span class="en">③ Holding ground: senior, lead or owner</span></h4><p><span class="zh">冲击沿职级往上走。按今天定义的"资深工程师"，到 2035–37 年有一半以上可能遇到今天入门岗位的处境。<span class="tag op">意见 · 中等置信</span></span><span class="en">The impact moves up the ladder. By 2035–37, today's "senior engineer" role has a better-than-even chance of facing what entry-level faces now. <span class="tag op">Opinion · medium confidence</span></span></p><span class="pill unclear"><span class="zh">方向偏负面</span><span class="en">Leans negative</span></span></div>
+  </div>
+
+  <figure class="chart" id="c-human">
+    <figcaption><div class="t"><span class="zh">哪些环节还需要人？能撑多久？</span><span class="en">Which parts still need people — and for how long?</span></div><div class="s"><span class="zh">深色：比较确定仍需要人的时期；浅色：不确定区间。竖线标出 2029 年毕业和 2035–40 年成为资深的时间</span><span class="en">Dark: fairly sure humans are still needed. Light: uncertain range. Markers show graduation (2029) and reaching senior level (2035–40)</span></div></figcaption>
+    <div class="plot"></div>
+    <div class="chart-legend" data-legend="human"></div>
+    <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+    <p class="src"><span class="zh">意见，低到中等置信。问责类岗位可能持续几十年，但一个人能为越来越多的 agent 签字，所以每单位产出需要的人数持续下降。这些环节都偏"薄"，而且都需要经验，正是初级岗位过去提供的那种经验。</span><span class="en">Opinion, low-to-medium confidence. Accountability roles may last decades, but one person can sign off on ever more agents, so people per unit of output keeps falling. All these layers are "thin", and all require the experience junior roles used to provide.</span></p>
+  </figure>
+</section>
+
+<!-- ============ SCENARIOS ============ -->
+<section id="scenarios">
+  <h2><span class="num">06</span><span class="zh">2030 / 2035 情景预测</span><span class="en">2030 / 2035 scenarios</span></h2>
+  <p class="lede"><span class="zh">美国软件工程岗位总量，以 2025 年约 190 万为 100。概率是意见，不是计算结果。</span><span class="en">Total US software-engineering jobs, indexed to 2025 (~1.9M) = 100. Probabilities are judgment, not computed.</span></p>
+  <figure class="chart" id="c-scen">
+    <figcaption><div class="t"><span class="zh">各情景的概率</span><span class="en">Probability of each scenario</span></div><div class="s"><span class="zh">2030 年中位数约 92；2035 年中位数约 72–75</span><span class="en">Median ≈ 92 in 2030; ≈ 72–75 in 2035</span></div></figcaption>
+    <div class="plot"></div>
+    <div class="chart-legend" data-legend="scen"></div>
+    <details class="tbl"><summary><span class="zh">查看数据表</span><span class="en">Show data table</span></summary><div class="tbl-body"></div></details>
+  </figure>
+  <div class="card tscroll" style="margin-top:14px">
+    <table class="data">
+      <thead><tr><th><span class="zh">情景</span><span class="en">Scenario</span></th><th><span class="zh">前提条件</span><span class="en">What it takes</span></th></tr></thead>
+      <tbody>
+        <tr><td><b>A</b> <span class="zh">弹性扩张</span><span class="en">Demand expansion</span></td><td><span class="zh">agent 的可靠性停在"强助手"水平；企业数字化需求被放大；入门招聘部分恢复。</span><span class="en">Agent reliability plateaus at "strong assistant"; digitization demand expands; entry hiring partly recovers.</span></td></tr>
+        <tr><td><b>B</b> <span class="zh">渐进压缩（主情景）</span><span class="en">Gradual compression (base case)</span></td><td><span class="zh">总量持平或略降；入门招聘比 2019 年低 40–60%；资深和 AI 相关岗位增长。</span><span class="en">Total flat to slightly down; entry hiring 40–60% below 2019; senior and AI roles grow.</span></td></tr>
+        <tr><td><b>C</b> <span class="zh">快速替代</span><span class="en">Rapid substitution</span></td><td><span class="zh">agent 能稳定完成多日任务；离职不补人（自然流失每年约 6%）加上结构性裁员。</span><span class="en">Agents reliably complete multi-day tasks; departures go unreplaced (~6%/yr attrition) plus structural layoffs.</span></td></tr>
+        <tr><td><b>D</b> <span class="zh">崩塌</span><span class="en">Collapse</span></td><td><span class="zh">需要大规模裁员；组织调整的速度限制了这种情况在 2030 年前出现。</span><span class="en">Requires mass layoffs; the speed of organizational change limits this before 2030.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src"><span class="zh">主要不确定因素，按重要性排：agent 的长时程可靠性（看 80% 成功率，而不是 50%）、企业的采用和重组速度、推理成本、监管和责任制度、宏观周期。</span><span class="en">Key uncertainties, in order: long-horizon agent reliability (watch the 80% success threshold, not 50%), enterprise adoption and reorganization speed, inference cost, regulation and liability, the macro cycle.</span></p>
+</section>
+
+<!-- ============ PLAN ============ -->
+<section id="plan">
+  <h2><span class="num">07</span><span class="zh">职业规划</span><span class="en">Career planning</span></h2>
+  <p class="lede"><span class="zh">不要把职业规划成"初级 → 中级 → 资深"的阶梯。等你爬到那里，上面几级台阶很可能已经被重新定义了。要回答的问题是："2040–2060 年哪些位置仍然需要人，我怎样提前站过去？"</span><span class="en">Don't plan your career as a junior → mid → senior ladder; the upper rungs will likely be redefined before you get there. The real question: "Which positions will still need people in 2040–2060, and how do I get there early?"</span></p>
+
+  <h3><span class="zh">四类仍然需要人的位置</span><span class="en">Four kinds of positions that still need people</span></h3>
+  <div class="pos-cards">
+    <div class="pos"><div class="ic">⚖</div><h4><span class="zh">为结果负责</span><span class="en">Accountability</span></h4><p><span class="zh">签字、法律责任、受监管行业。持续时间最长，但每个人负责的范围越来越大，需要的人越来越少。</span><span class="en">Sign-off, legal liability, regulated industries. Longest-lasting, but each person covers more and fewer are needed.</span></p></div>
+    <div class="pos"><div class="ic">◎</div><h4><span class="zh">领域判断</span><span class="en">Domain judgment</span></h4><p><span class="zh">知道在生物、金融、能源、制造等领域里什么值得做、AI 的输出哪里不对。</span><span class="en">Knowing what's worth building in biology, finance, energy, manufacturing — and where AI output is wrong.</span></p></div>
+    <div class="pos"><div class="ic">◆</div><h4><span class="zh">所有者</span><span class="en">Ownership</span></h4><p><span class="zh">客户、渠道、资本。一人公司会减少"雇员"岗位，但会增加"所有者"位置。</span><span class="en">Customers, distribution, capital. One-person companies cut employee roles but add owner positions.</span></p></div>
+    <div class="pos"><div class="ic">⚙</div><h4><span class="zh">物理世界</span><span class="en">The physical world</span></h4><p><span class="zh">机器人、硬件、能源、现场部署。受制造和安全认证约束，被自动化得晚，但最终也会。</span><span class="en">Robotics, hardware, energy, field deployment. Bound by manufacturing and safety certification, so automated later — but eventually too.</span></p></div>
+  </div>
+
+  <h3><span class="zh">个性化规划工具</span><span class="en">Personal planner</span></h3>
+  <div class="card planner" id="planner">
+    <div class="row"><div class="lab"><span class="zh">1. 你现在是</span><span class="en">1. You are a</span></div><div class="chips" data-group="year"></div></div>
+    <div class="row"><div class="lab"><span class="zh">2. 你感兴趣的方向（可多选）</span><span class="en">2. Directions you're drawn to (pick any)</span></div><div class="chips" data-group="dir"></div></div>
+    <div class="plan-out" id="plan-out"></div>
+    <p class="src"><span class="zh">选择和勾选只保存在你自己的浏览器里，不会上传。</span><span class="en">Your choices and checkmarks are stored only in your own browser and never uploaded.</span></p>
+  </div>
+
+  <h3><span class="zh">方向选择指南</span><span class="en">Direction guide</span></h3>
+  <div class="card tscroll">
+    <table class="data">
+      <thead><tr><th><span class="zh">方向</span><span class="en">Direction</span></th><th><span class="zh">为什么相对耐久</span><span class="en">Why it's more durable</span></th><th><span class="zh">要搭配什么</span><span class="en">Pair it with</span></th><th><span class="zh">风险</span><span class="en">Risk</span></th></tr></thead>
+      <tbody id="dir-table"></tbody>
+    </table>
+  </div>
+
+  <h3><span class="zh">按阶段的行动清单</span><span class="en">Stage-by-stage checklist</span></h3>
+  <div class="roadmap" id="roadmap"></div>
+
+  <h3><span class="zh">两个时间尺度</span><span class="en">Two time horizons</span></h3>
+  <div class="two-col">
+    <div class="card"><b><span class="zh">未来 3–5 年：先进门</span><span class="en">Next 3–5 years: get in</span></b>
+      <ul class="tight">
+        <li><span class="zh">把实习当作第一指标。每个岗位约 109 人竞争，要从大一就开始投。</span><span class="en">Treat internships as metric #1. ~109 applicants per listing, so start applying from freshman year.</span></li>
+        <li><span class="zh">熟练使用 agent 是录用门槛，不是加分项。要拿出证据：一个人加 AI 做成并上线、有人在用的东西。</span><span class="en">Agent fluency is the bar, not a bonus. Show proof: something you and AI shipped that real people use.</span></li>
+        <li><span class="zh">瞄准还在增长的方向：AI 系统、基础设施、安全、嵌入式和机器人、受监管行业。大部分开发者其实受雇于非科技公司。</span><span class="en">Aim where hiring grows: AI systems, infrastructure, security, embedded and robotics, regulated industries. Most developers work outside tech companies.</span></li>
+        <li><span class="zh">读硕士要有明确目标，不要用来推迟就业；尽量少背债。</span><span class="en">Do a master's only with a clear target, not to delay; keep debt low.</span></li>
+      </ul>
+    </div>
+    <div class="card"><b><span class="zh">20 年以上：站对位置</span><span class="en">20+ years: be in the right position</span></b>
+      <ul class="tight">
+        <li><span class="zh">不要把身份定义为"写代码的人"，而是"在某个领域里，借助算力对结果负责的人"。</span><span class="en">Don't define yourself as "someone who writes code" but as "someone who owns outcomes in a field, using compute".</span></li>
+        <li><span class="zh">劳动收入在软件价值中的占比下降时，价值更多流向掌握客户、渠道和股权的一方。这是职业层面的一般判断，不是投资建议。</span><span class="en">As labor's share of software value falls, value flows to those holding customers, distribution and equity. A general career point, not investment advice.</span></li>
+        <li><span class="zh">预期一生会有 2–3 次大的职业转向，把持续学习当作常态。</span><span class="en">Expect 2–3 major career pivots; make continuous learning the default.</span></li>
+        <li><span class="zh">CS 训练的量化和系统思维可以迁移到量化金融、产品、数据、技术销售、咨询、政策。</span><span class="en">CS-trained quantitative and systems thinking transfers to quant finance, product, data, technical sales, consulting and policy.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNALS ============ -->
+<section id="signals">
+  <h2><span class="num">08</span><span class="zh">每年值得看的信号</span><span class="en">Signals to watch each year</span></h2>
+  <p class="lede"><span class="zh">出现这些信号，就应该修正上面的判断。</span><span class="en">If these show up, revise the conclusions above.</span></p>
+  <div class="card tscroll">
+    <table class="data signals">
+      <thead><tr><th><span class="zh">方向</span><span class="en">Direction</span></th><th><span class="zh">信号</span><span class="en">Signal</span></th><th><span class="zh">去哪看</span><span class="en">Where</span></th></tr></thead>
+      <tbody>
+        <tr><td><span class="arrow-down">▼ <span class="zh">更悲观</span><span class="en">Worse</span></span></td><td><span class="zh">软件开发者总量首次同比下降</span><span class="en">Total software-developer employment falls year over year for the first time</span></td><td>BLS OEWS <span class="zh">（每年春季）</span><span class="en">(each spring)</span></td></tr>
+        <tr><td><span class="arrow-down">▼ <span class="zh">更悲观</span><span class="en">Worse</span></span></td><td><span class="zh">资深组的就业也开始下降，而不只是 22–25 岁</span><span class="en">Older/senior groups start declining too, not just ages 22–25</span></td><td><span class="zh">斯坦福 Canaries 看板</span><span class="en">Stanford Canaries dashboard</span></td></tr>
+        <tr><td><span class="arrow-down">▼ <span class="zh">更悲观</span><span class="en">Worse</span></span></td><td><span class="zh">AI 在 80% 成功率下能完成的任务长度达到"一周"量级</span><span class="en">AI completes week-long tasks at 80% reliability</span></td><td>METR</td></tr>
+        <tr><td><span class="arrow-down">▼ <span class="zh">更悲观</span><span class="en">Worse</span></span></td><td><span class="zh">大公司营收增长超过 15%，工程师人数却持平或下降</span><span class="en">Big tech grows revenue >15% with flat or falling engineering headcount</span></td><td><span class="zh">公司财报</span><span class="en">Earnings reports</span></td></tr>
+        <tr><td><span class="arrow-down">▼ <span class="zh">更悲观</span><span class="en">Worse</span></span></td><td><span class="zh">CS 失业率超过 9%，同时不充分就业率上升</span><span class="en">CS unemployment above 9% with rising underemployment</span></td><td><span class="zh">纽约联储</span><span class="en">NY Fed</span></td></tr>
+        <tr><td><span class="arrow-up">▲ <span class="zh">更乐观</span><span class="en">Better</span></span></td><td><span class="zh">22–25 岁就业回升，初级岗位在招聘中的占比恢复</span><span class="en">Ages 22–25 employment recovers and the junior share of postings rebounds</span></td><td><span class="zh">斯坦福看板、Indeed</span><span class="en">Stanford dashboard, Indeed</span></td></tr>
+        <tr><td><span class="arrow-up">▲ <span class="zh">更乐观</span><span class="en">Better</span></span></td><td><span class="zh">Indeed 软件岗位指数回到 90 以上，且不只是资深岗位在涨</span><span class="en">Indeed software index back above 90, and not just senior roles</span></td><td>FRED / Indeed</td></tr>
+        <tr><td><span class="arrow-up">▲ <span class="zh">更乐观</span><span class="en">Better</span></span></td><td><span class="zh">AI 时间跨度的增长明显放缓</span><span class="en">AI time-horizon growth clearly slows</span></td><td>METR</td></tr>
+        <tr><td><span class="arrow-up">▲ <span class="zh">更乐观</span><span class="en">Better</span></span></td><td><span class="zh">出台针对关键系统、要求人工签字的问责法规</span><span class="en">Liability rules requiring human sign-off on critical systems</span></td><td><span class="zh">立法与监管动态</span><span class="en">Legislation and regulators</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap" id="sources">
+  <h2 style="font-size:20px"><span class="zh">来源</span><span class="en">Sources</span></h2>
+  <p><span class="zh">优先使用一手来源。部分 2026 年下半年的数据（Indeed 10 月读数、METR 新版测量）来自二手转述，已在正文中说明。</span><span class="en">Primary sources preferred. Some late-2026 figures (Indeed's October reading, METR's newest measurements) come from secondary reports and are flagged in the text.</span></p>
+  <ol>
+    <li><a href="https://www.newyorkfed.org/research/college-labor-market">Federal Reserve Bank of New York — The Labor Market for Recent College Graduates</a></li>
+    <li><a href="https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/">Indeed Hiring Lab — AI and Job Postings (Jul 2026)</a> · <a href="https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE">FRED: Software Development Job Postings on Indeed</a> · <a href="https://fredblog.stlouisfed.org/2023/03/was-there-a-tech-hiring-bubble/">FRED Blog — Was there a tech hiring bubble?</a></li>
+    <li><a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf">Stanford Digital Economy Lab — Canaries in the Coal Mine? (Aug 2026)</a> · <a href="https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/">Canaries dashboard</a></li>
+    <li><a href="https://www.federalreserve.gov/econres/feds/ai-and-coder-employment-compiling-the-evidence.htm">Federal Reserve Board — AI and Coder Employment: Compiling the Evidence (2026)</a> · <a href="https://fredblog.stlouisfed.org/2026/08/is-ai-reducing-employment-for-software-coders/">FRED Blog — Is AI reducing employment for software coders?</a></li>
+    <li><a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm">BLS — Software Developers, QA Analysts and Testers</a> · <a href="https://www.bls.gov/OOH/computer-and-information-technology/computer-programmers.htm">BLS — Computer Programmers</a></li>
+    <li><a href="https://www.studentclearinghouse.org/nscblog/computer-science-enrollment-is-cooling/">National Student Clearinghouse — Computer Science Enrollment Is Cooling</a> · <a href="https://www.studentclearinghouse.org/nscblog/computer-science-has-highest-increase-in-bachelors-earners/">CS bachelor's earners</a></li>
+    <li><a href="https://naceweb.org/about-us/press/2026/salaries-expected-to-climb-for-class-of-2026-grads-despite-flat-hiring">NACE — Class of 2026 salary projections</a></li>
+    <li><a href="https://washingtonmonthly.com/2026/08/27/internship-apocalypse-ai-summer-jobs/">Washington Monthly — The Internship Apocalypse (Handshake data)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/METR">METR — AI time horizons (overview)</a></li>
+    <li><a href="https://www.techspot.com/news/112152-google-ai-now-generates-75-new-code-up.html">Google: 75% of new code AI-generated (Apr 2026)</a> · <a href="https://www.techspot.com/news/112408-anthropic-more-than-90-code-now-written-ai.html">Anthropic: 70–90%</a></li>
+    <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">Federal Reserve — FOMC statement, Oct 28, 2026</a> · <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm">Dec 10, 2025</a></li>
+    <li><a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf?v=14854">USDA ERS — The 20th Century Transformation of U.S. Agriculture and Farm Policy</a></li>
+  </ol>
+  <p><span class="zh">本页内容由 AI 辅助研究与撰写。包含推断与个人判断，已按类型标注，不构成职业、财务或投资建议。</span><span class="en">This page was researched and written with AI assistance. It contains inferences and judgments, labeled by type, and is not career, financial or investment advice.</span></p>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var root = document.documentElement;
+var LS = {
+  get: function(k, d){ try { var v = localStorage.getItem('aics:' + k); return v === null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set: function(k, v){ try { localStorage.setItem('aics:' + k, JSON.stringify(v)); } catch(e){} }
+};
+function lang(){ return root.dataset.lang; }
+function tr(o){ return (o && typeof o === 'object') ? o[lang()] : o; }
+
+/* ---------- language ---------- */
+function setLang(l){
+  root.dataset.lang = l;
+  root.lang = l === 'zh' ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.setLang === l)); });
+  LS.set('lang', l);
+  renderAll();
+}
+document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.setLang); }); });
+
+/* ---------- tooltip ---------- */
+var tip = document.getElementById('tip');
+var tipOwner = null;
+function fillTip(c){
+  tip.replaceChildren();
+  if (c.title){ var h = document.createElement('div'); h.className = 'tt-title'; h.textContent = c.title; tip.appendChild(h); }
+  (c.rows || []).forEach(function(r){
+    var row = document.createElement('div'); row.className = 'tt-row';
+    if (r.color){ var k = document.createElement('span'); k.className = 'tt-key'; k.style.background = r.color; row.appendChild(k); }
+    var v = document.createElement('strong'); v.textContent = r.value; row.appendChild(v);
+    if (r.name){ var n = document.createElement('span'); n.className = 'tt-name'; n.textContent = r.name; row.appendChild(n); }
+    tip.appendChild(row);
+  });
+  if (c.note){ var nt = document.createElement('div'); nt.className = 'tt-note'; nt.textContent = c.note; tip.appendChild(nt); }
+}
+function placeTip(x, y){
+  var w = tip.offsetWidth, h = tip.offsetHeight, vw = window.innerWidth;
+  var left = Math.min(Math.max(8, x + 14), vw - w - 8);
+  var top = y - h - 12; if (top < 8) top = y + 18;
+  tip.style.left = left + 'px'; tip.style.top = top + 'px';
+}
+function showTip(c, x, y, owner){ fillTip(c); tip.classList.add('on'); placeTip(x, y); tipOwner = owner; }
+function hideTip(){ tip.classList.remove('on'); tipOwner = null; }
+document.addEventListener('pointerdown', function(e){ if (tipOwner && !tipOwner.contains(e.target)) hideTip(); });
+window.addEventListener('scroll', function(){ if (tipOwner) hideTip(); }, {passive:true});
+function bindTip(node, getContent, group){
+  node.setAttribute('tabindex', '0');
+  function on(e){ if (group) group.classList.add('hover'); showTip(getContent(e), e.clientX, e.clientY, node); }
+  node.addEventListener('pointerenter', on);
+  node.addEventListener('pointermove', function(e){ if (tipOwner === node){ fillTip(getContent(e)); placeTip(e.clientX, e.clientY); } });
+  node.addEventListener('pointerdown', on);
+  node.addEventListener('pointerleave', function(e){ if (group) group.classList.remove('hover'); if (e.pointerType === 'mouse') hideTip(); });
+  node.addEventListener('focus', function(){ var r = node.getBoundingClientRect(); if (group) group.classList.add('hover'); showTip(getContent(null), r.left + r.width/2, r.top, node); });
+  node.addEventListener('blur', function(){ if (group) group.classList.remove('hover'); hideTip(); });
+}
+
+/* ---------- svg helpers ---------- */
+var NS = 'http://www.w3.org/2000/svg';
+function S(tag, attrs, parent){
+  var e = document.createElementNS(NS, tag);
+  if (attrs) for (var k in attrs){
+    if (k === 'text') e.textContent = attrs[k];
+    else if (k === 'fill' || k === 'stroke') e.style[k] = attrs[k];
+    else e.setAttribute(k, attrs[k]);
+  }
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function svgFor(plot, w, h, label){
+  plot.replaceChildren();
+  var svg = S('svg', {viewBox: '0 0 ' + w + ' ' + h, width: w, height: h, role: 'img', 'aria-label': label});
+  plot.appendChild(svg);
+  return svg;
+}
+/* column with rounded data end (4px), square at baseline */
+function colPath(x, y0, y1, w){
+  var r = Math.min(4, Math.abs(y1 - y0), w/2);
+  if (y1 < y0){ // grows up
+    return 'M'+x+','+y0+'V'+(y1+r)+'Q'+x+','+y1+' '+(x+r)+','+y1+'H'+(x+w-r)+'Q'+(x+w)+','+y1+' '+(x+w)+','+(y1+r)+'V'+y0+'Z';
+  }
+  return 'M'+x+','+y0+'V'+(y1-r)+'Q'+x+','+y1+' '+(x+r)+','+y1+'H'+(x+w-r)+'Q'+(x+w)+','+y1+' '+(x+w)+','+(y1-r)+'V'+y0+'Z';
+}
+/* horizontal bar, rounded data end, square at baseline */
+function barPath(x0, x1, y, h){
+  var r = Math.min(4, Math.abs(x1 - x0), h/2);
+  if (x1 >= x0){
+    return 'M'+x0+','+y+'H'+(x1-r)+'Q'+x1+','+y+' '+x1+','+(y+r)+'V'+(y+h-r)+'Q'+x1+','+(y+h)+' '+(x1-r)+','+(y+h)+'H'+x0+'Z';
+  }
+  return 'M'+x0+','+y+'H'+(x1+r)+'Q'+x1+','+y+' '+x1+','+(y+r)+'V'+(y+h-r)+'Q'+x1+','+(y+h)+' '+(x1+r)+','+(y+h)+'H'+x0+'Z';
+}
+function cssVar(name){ return getComputedStyle(root).getPropertyValue(name).trim(); }
+function measure(svg, str, cls){
+  var t = S('text', {x: -9999, y: -9999, text: str, 'class': cls || ''}, svg);
+  var w = t.getComputedTextLength(); svg.removeChild(t); return w;
+}
+function table(fig, head, rows){
+  var body = fig.querySelector('.tbl-body'); if (!body) return;
+  body.replaceChildren();
+  var tb = document.createElement('table'), th = document.createElement('thead'), tr0 = document.createElement('tr');
+  head.forEach(function(h){ var c = document.createElement('th'); c.textContent = h; tr0.appendChild(c); });
+  th.appendChild(tr0); tb.appendChild(th);
+  var bd = document.createElement('tbody');
+  rows.forEach(function(r){ var tr = document.createElement('tr'); r.forEach(function(v){ var c = document.createElement('td'); c.textContent = v; tr.appendChild(c); }); bd.appendChild(tr); });
+  tb.appendChild(bd); body.appendChild(tb);
+}
+function legend(fig, key, items){
+  var el = fig.querySelector('[data-legend="' + key + '"]'); if (!el) return;
+  el.replaceChildren();
+  items.forEach(function(it){
+    var s = document.createElement('span');
+    var sw = document.createElement('span'); sw.className = it.line ? 'ln' : 'sw'; sw.style.background = it.color;
+    s.appendChild(sw); s.appendChild(document.createTextNode(it.name)); el.appendChild(s);
+  });
+}
+
+/* ---------- chart: column chart (supports negatives, groups) ---------- */
+function columnChart(fig, spec){
+  var plot = fig.querySelector('.plot');
+  var W = Math.max(280, plot.clientWidth), H = spec.height || 240;
+  var m = {l: 40, r: 8, t: 22, b: spec.catLines === 2 ? 44 : 30};
+  var svg = svgFor(plot, W, H, tr(spec.title));
+  var lo = spec.min, hi = spec.max;
+  var y = function(v){ return m.t + (hi - v) / (hi - lo) * (H - m.t - m.b); };
+  spec.ticks.forEach(function(tv){
+    var yy = Math.round(y(tv)) + .5;
+    S('line', {x1: m.l, x2: W - m.r, y1: yy, y2: yy, 'stroke-width': 1, stroke: tv === 0 ? 'var(--axis)' : 'var(--grid)'}, svg);
+    S('text', {x: m.l - 6, y: yy + 4, 'text-anchor': 'end', text: spec.tickFmt(tv)}, svg);
+  });
+  var n = spec.cats.length, ns = spec.series.length;
+  var band = (W - m.l - m.r) / n;
+  var gap = spec.gap || 2;
+  var bw = Math.min(24, (band * 0.7 - (ns - 1) * gap) / ns);
+  var groupW = ns * bw + (ns - 1) * gap;
+  spec.cats.forEach(function(cat, i){
+    var gx = m.l + band * i + (band - groupW) / 2;
+    spec.series.forEach(function(s, j){
+      var v = s.values[i]; if (v === null || v === undefined) return;
+      var x = gx + j * (bw + gap), y0 = y(0), y1 = y(v);
+      var g = S('g', {}, svg);
+      S('path', {d: colPath(x, y0, y1, bw), fill: s.color, 'class': 'mark'}, g);
+      var lbl = spec.valFmt(v);
+      S('text', {x: x + bw/2, y: v >= 0 ? y1 - 6 : y1 + 15, 'text-anchor': 'middle', 'class': 'strong', text: lbl}, g);
+      var hit = S('rect', {x: x - 6, y: Math.min(y0, y1) - 20, width: bw + 12, height: Math.abs(y1 - y0) + 40, 'class': 'hit', 'aria-label': tr(cat) + ' ' + tr(s.name || '') + ' ' + lbl}, g);
+      bindTip(hit, function(){ return {title: tr(cat), rows: [{value: lbl, name: tr(s.name || spec.seriesName || ''), color: s.color}], note: spec.notes ? tr(spec.notes[i]) : ''}; }, g);
+    });
+    var cl = tr(cat).split('\n');
+    cl.forEach(function(line, k){ S('text', {x: m.l + band * i + band/2, y: H - m.b + 18 + k * 14, 'text-anchor': 'middle', text: line}, svg); });
+  });
+  if (spec.legend) legend(fig, spec.legend, spec.series.map(function(s){ return {name: tr(s.name), color: s.color}; }));
+  table(fig, [tr({zh:'类别', en:'Category'})].concat(spec.series.map(function(s){ return tr(s.name || spec.seriesName); })),
+    spec.cats.map(function(c, i){ return [tr(c).replace('\n', ' ')].concat(spec.series.map(function(s){ return spec.valFmt(s.values[i]); })); }));
+}
+
+/* ---------- chart: diverging horizontal bars ---------- */
+function divBars(fig, spec){
+  var plot = fig.querySelector('.plot');
+  var W = Math.max(280, plot.clientWidth);
+  var rowH = 50, m = {l: 8, r: 8, t: 6, b: 22};
+  var H = m.t + spec.rows.length * rowH + m.b;
+  var svg = svgFor(plot, W, H, tr(spec.title));
+  var lo = spec.min, hi = spec.max;
+  var x = function(v){ return m.l + (v - lo) / (hi - lo) * (W - m.l - m.r); };
+  spec.ticks.forEach(function(tv){
+    var xx = Math.round(x(tv)) + .5;
+    S('line', {x1: xx, x2: xx, y1: m.t, y2: H - m.b, 'stroke-width': 1, stroke: tv === 0 ? 'var(--axis)' : 'var(--grid)'}, svg);
+    S('text', {x: xx, y: H - 6, 'text-anchor': 'middle', text: (tv > 0 ? '+' : '') + tv + '%'}, svg);
+  });
+  spec.rows.forEach(function(r, i){
+    var top = m.t + i * rowH;
+    var g = S('g', {}, svg);
+    var x0 = x(0), x1 = x(r.value), col = r.value >= 0 ? 'var(--pos)' : 'var(--neg)';
+    var lab = tr(r.label);
+    S('text', {x: r.value >= 0 ? x0 + 4 : x0 - 4, y: top + 14, 'text-anchor': r.value >= 0 ? 'start' : 'end', text: lab}, g);
+    S('path', {d: barPath(x0, x1, top + 22, 16), fill: col, 'class': 'mark'}, g);
+    var vl = (r.value > 0 ? '+' : '') + r.value + '%' + (r.approx ? '*' : '');
+    S('text', {x: r.value >= 0 ? x1 + 6 : x1 - 6, y: top + 35, 'text-anchor': r.value >= 0 ? 'start' : 'end', 'class': 'strong', text: vl}, g);
+    var hit = S('rect', {x: Math.min(x0, x1) - 8, y: top + 2, width: Math.abs(x1 - x0) + 16, height: rowH - 4, 'class': 'hit', 'aria-label': lab + ' ' + vl}, g);
+    bindTip(hit, function(){ return {title: lab, rows: [{value: vl, color: r.value >= 0 ? cssVar('--pos') : cssVar('--neg')}], note: tr(r.note || '')}; }, g);
+  });
+  table(fig, [tr({zh:'群体', en:'Group'}), tr({zh:'变化', en:'Change'})], spec.rows.map(function(r){ return [tr(r.label), (r.value > 0 ? '+' : '') + r.value + '%' + (r.approx ? ' (≈)' : '')]; }));
+}
+
+/* ---------- chart: line over time ---------- */
+function lineChart(fig, spec){
+  var plot = fig.querySelector('.plot');
+  var W = Math.max(280, plot.clientWidth), H = W < 520 ? 250 : 300;
+  var m = {l: 36, r: 14, t: 26, b: 28};
+  var svg = svgFor(plot, W, H, tr(spec.title));
+  var t0 = spec.x0, t1 = spec.x1;
+  var x = function(t){ return m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r); };
+  var y = function(v){ return m.t + (spec.max - v) / spec.max * (H - m.t - m.b); };
+  spec.ticks.forEach(function(tv){
+    var yy = Math.round(y(tv)) + .5;
+    S('line', {x1: m.l, x2: W - m.r, y1: yy, y2: yy, 'stroke-width': 1, stroke: tv === 0 ? 'var(--axis)' : 'var(--grid)'}, svg);
+    S('text', {x: m.l - 6, y: yy + 4, 'text-anchor': 'end', text: String(tv)}, svg);
+  });
+  for (var yr = Math.ceil(t0); yr <= t1; yr++){
+    S('text', {x: x(yr), y: H - 8, 'text-anchor': 'middle', text: (W < 420 ? "'" + String(yr).slice(2) : String(yr))}, svg);
+  }
+  // reference: pre-pandemic = 100
+  var yr100 = Math.round(y(100)) + .5;
+  S('line', {x1: m.l, x2: W - m.r, y1: yr100, y2: yr100, 'stroke-width': 1, stroke: 'var(--axis)'}, svg);
+  S('text', {x: x(2024), y: yr100 - 5, 'text-anchor': 'middle', text: tr({zh:'疫情前 = 100', en:'Pre-pandemic = 100'})}, svg);
+  // annotation: ChatGPT
+  spec.events.forEach(function(ev){
+    var xe = Math.round(x(ev.t)) + .5;
+    S('line', {x1: xe, x2: xe, y1: m.t - 8, y2: H - m.b, 'stroke-width': 1, stroke: 'var(--axis)'}, svg);
+    S('text', {x: xe + 4, y: m.t - 12 + 12, text: tr(ev.label)}, svg);
+  });
+  var pts = spec.points.map(function(p){ return {x: x(p.t), y: y(p.v), p: p}; });
+  var area = 'M' + pts[0].x + ',' + y(0) + pts.map(function(q){ return 'L' + q.x + ',' + q.y; }).join('') + 'L' + pts[pts.length-1].x + ',' + y(0) + 'Z';
+  S('path', {d: area, fill: 'var(--wash)'}, svg);
+  S('path', {d: 'M' + pts.map(function(q){ return q.x + ',' + q.y; }).join('L'), fill: 'none', stroke: 'var(--s1)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round'}, svg);
+  var cross = S('line', {x1: 0, x2: 0, y1: m.t, y2: H - m.b, stroke: 'var(--ink-3)', 'stroke-width': 1, opacity: 0}, svg);
+  pts.forEach(function(q){
+    S('circle', {cx: q.x, cy: q.y, r: 6, fill: 'var(--surface)'}, svg);
+    S('circle', {cx: q.x, cy: q.y, r: 4, fill: 'var(--s1)'}, svg);
+    if (q.p.lab){
+      var anchor = q.p.lab.anchor || 'middle';
+      S('text', {x: q.x + (q.p.lab.dx || 0), y: q.y + (q.p.lab.dy || -10), 'text-anchor': anchor, 'class': 'strong', text: q.p.disp || String(q.p.v)}, svg);
+    }
+  });
+  var overlay = S('rect', {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, 'class': 'hit', 'aria-label': tr(spec.title)}, svg);
+  var cur = pts.length - 1;
+  function nearest(e){
+    if (!e) return cur;
+    var r = svg.getBoundingClientRect(), sx = (e.clientX - r.left) * (W / r.width);
+    var best = 0, bd = Infinity; pts.forEach(function(q, i){ var d = Math.abs(q.x - sx); if (d < bd){ bd = d; best = i; } }); return best;
+  }
+  bindTip(overlay, function(e){
+    cur = nearest(e); var q = pts[cur];
+    cross.setAttribute('x1', q.x); cross.setAttribute('x2', q.x); cross.setAttribute('opacity', 1);
+    return {title: tr(q.p.date), rows: [{value: q.p.disp || String(q.p.v), name: tr({zh:'指数', en:'index'}), color: cssVar('--s1')}], note: tr(q.p.note || '')};
+  });
+  overlay.addEventListener('pointerleave', function(){ cross.setAttribute('opacity', 0); });
+  overlay.addEventListener('blur', function(){ cross.setAttribute('opacity', 0); });
+  overlay.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+      e.preventDefault(); cur = Math.max(0, Math.min(pts.length - 1, cur + (e.key === 'ArrowRight' ? 1 : -1)));
+      var q = pts[cur]; cross.setAttribute('x1', q.x); cross.setAttribute('x2', q.x); cross.setAttribute('opacity', 1);
+      var r = svg.getBoundingClientRect();
+      showTip({title: tr(q.p.date), rows: [{value: q.p.disp || String(q.p.v), name: tr({zh:'指数', en:'index'}), color: cssVar('--s1')}], note: tr(q.p.note || '')}, r.left + q.x * r.width / W, r.top + q.y * r.height / H, overlay);
+    }
+  });
+  table(fig, [tr({zh:'时间', en:'Date'}), tr({zh:'指数', en:'Index'}), tr({zh:'说明', en:'Note'})], spec.points.map(function(p){ return [tr(p.date), p.disp || String(p.v), tr(p.note || '')]; }));
+}
+
+/* ---------- chart: tall segmented bars (scenarios) ---------- */
+function segBars(fig, spec){
+  var plot = fig.querySelector('.plot');
+  var W = Math.max(280, plot.clientWidth);
+  var rowH = 64, m = {l: 0, r: 0, t: 4, b: 4};
+  var H = m.t + spec.rows.length * rowH + m.b;
+  var svg = svgFor(plot, W, H, tr(spec.title));
+  spec.rows.forEach(function(row, i){
+    var top = m.t + i * rowH;
+    S('text', {x: 0, y: top + 14, 'class': 'strong', text: row.label}, svg);
+    var x = 0, total = W;
+    var nParts = row.parts.filter(function(p){ return p.v > 0; }).length;
+    var avail = total - (nParts - 1) * 2;
+    row.parts.forEach(function(p, j){
+      if (p.v <= 0) return;
+      var w = avail * p.v / 100;
+      var g = S('g', {}, svg);
+      S('rect', {x: x, y: top + 24, width: w, height: 28, rx: 4, ry: 4, fill: spec.colors[j], 'class': 'mark'}, g);
+      var txt = p.v + '%';
+      var full = spec.names[j].short + ' ' + txt;
+      var cls = spec.inkDark[j] ? 'in-dark' : 'in-light';
+      if (measure(svg, full, cls) + 12 < w) S('text', {x: x + 6, y: top + 42, 'class': cls, text: full}, g);
+      else if (measure(svg, txt, cls) + 10 < w) S('text', {x: x + 5, y: top + 42, 'class': cls, text: txt}, g);
+      var hit = S('rect', {x: x, y: top + 20, width: w, height: 36, 'class': 'hit', 'aria-label': row.label + ' ' + tr(spec.names[j].name) + ' ' + p.range + ' ' + txt}, g);
+      bindTip(hit, function(){ return {title: row.label + ' · ' + tr(spec.names[j].name), rows: [{value: txt, name: tr({zh:'概率', en:'probability'}), color: spec.colorsResolved[j]}], note: tr({zh:'岗位指数 ', en:'Jobs index '}) + p.range}; }, g);
+      x += w + 2;
+    });
+  });
+  legend(fig, 'scen', spec.names.map(function(n, j){ return {name: n.short + ' ' + tr(n.name), color: spec.colors[j]}; }));
+  var head = [tr({zh:'年份', en:'Year'})].concat(spec.names.map(function(n){ return n.short + ' ' + tr(n.name); }));
+  table(fig, head, spec.rows.map(function(r){ return [r.label].concat(r.parts.map(function(p){ return p.v + '% (' + p.range + ')'; })); }));
+}
+
+/* ---------- chart: range timeline ---------- */
+function rangeChart(fig, spec){
+  var plot = fig.querySelector('.plot');
+  var W = Math.max(280, plot.clientWidth);
+  var rowH = 48, m = {l: 4, r: 14, t: 44, b: 24};
+  var H = m.t + spec.rows.length * rowH + m.b;
+  var svg = svgFor(plot, W, H, tr(spec.title));
+  var x = function(t){ return m.l + (t - spec.x0) / (spec.x1 - spec.x0) * (W - m.l - m.r); };
+  // senior band
+  S('rect', {x: x(2035), y: m.t - 22, width: x(2040) - x(2035), height: H - m.t - m.b + 22, fill: 'var(--surface-2)'}, svg);
+  [2030, 2040, 2050, 2060].forEach(function(tv){
+    var xx = Math.round(x(tv)) + .5;
+    S('line', {x1: xx, x2: xx, y1: m.t - 6, y2: H - m.b, stroke: 'var(--grid)', 'stroke-width': 1}, svg);
+    S('text', {x: xx, y: H - 6, 'text-anchor': 'middle', text: String(tv)}, svg);
+  });
+  var xg = Math.round(x(2029)) + .5;
+  S('line', {x1: xg, x2: xg, y1: m.t - 22, y2: H - m.b, stroke: 'var(--ink-3)', 'stroke-width': 1}, svg);
+  S('text', {x: xg + 4, y: m.t - 12, 'text-anchor': 'start', text: tr({zh:'2029 毕业', en:'Grad 2029'})}, svg);
+  S('text', {x: x(2035) + 4, y: m.t - 28, 'text-anchor': 'start', text: tr({zh:'成为资深 2035–40', en:'Senior 2035–40'})}, svg);
+  spec.rows.forEach(function(r, i){
+    var top = m.t + i * rowH;
+    var g = S('g', {}, svg);
+    var lab = tr(r.label);
+    S('text', {x: x(spec.x0) + 2, y: top + 13, text: lab}, g);
+    var xs = x(spec.x0), xa = x(r.a), xb = x(Math.min(r.b, spec.x1));
+    S('path', {d: barPath(xs, xa, top + 20, 14), fill: 'var(--s1)', 'class': 'mark'}, g);
+    if (xb > xa + 2){
+      S('path', {d: barPath(xa + 2, xb, top + 20, 14), fill: 'var(--wash-2)', 'class': 'mark'}, g);
+    }
+    var lbl = r.a + '–' + (r.b >= spec.x1 ? (spec.x1 + '+') : r.b);
+    var hit = S('rect', {x: xs, y: top, width: Math.max(xb - xs, 40), height: rowH - 4, 'class': 'hit', 'aria-label': lab + ' ' + lbl}, g);
+    bindTip(hit, function(){ return {title: lab, rows: [{value: lbl, name: tr({zh:'预计仍需要人直到', en:'humans needed until'}), color: cssVar('--s1')}], note: tr(r.note)}; }, g);
+  });
+  legend(fig, 'human', [{name: tr({zh:'比较确定', en:'Fairly sure'}), color: cssVar('--s1')}, {name: tr({zh:'不确定区间', en:'Uncertain range'}), color: cssVar('--wash-2')}]);
+  table(fig, [tr({zh:'环节', en:'Layer'}), tr({zh:'比较确定至', en:'Fairly sure until'}), tr({zh:'可能延续至', en:'May last until'}), tr({zh:'说明', en:'Note'})],
+    spec.rows.map(function(r){ return [tr(r.label), String(r.a), r.b >= spec.x1 ? spec.x1 + '+' : String(r.b), tr(r.note)]; }));
+}
+
+/* ---------- data ---------- */
+function charts(){
+  lineChart(document.getElementById('c-indeed'), {
+    title: {zh:'软件开发岗位发布指数', en:'Software development postings index'},
+    x0: 2020, x1: 2027, max: 225, ticks: [0, 50, 100, 150, 200],
+    events: [{t: 2022.91, label: {zh:'ChatGPT 发布', en:'ChatGPT'}}],
+    points: [
+      {t: 2020.08, v: 100, date: {zh:'2020 年 2 月', en:'Feb 2020'}, note: {zh:'基准', en:'Baseline'}},
+      {t: 2022.12, v: 200, disp: '≈200', date: {zh:'2022 年 2 月（峰值）', en:'Feb 2022 (peak)'}, note: {zh:'圣路易斯联储：比 2020 年 2 月翻倍以上', en:'St. Louis Fed: more than double Feb 2020'}, lab: {dy: -10}},
+      {t: 2022.54, v: 196.4, date: {zh:'2022 年 7 月', en:'Jul 2022'}, note: {zh:'Indeed：比疫情前高 96.4%', en:'Indeed: 96.4% above pre-pandemic'}},
+      {t: 2025.37, v: 61.1, date: {zh:'2025 年 5 月（谷底）', en:'May 2025 (trough)'}, note: {zh:'比疫情前低约 39%', en:'~39% below pre-pandemic'}, lab: {dy: 20}},
+      {t: 2025.53, v: 64, date: {zh:'2025 年 7 月', en:'Jul 2025'}, note: {zh:'Indeed：比疫情前低 36%', en:'Indeed: 36% below pre-pandemic'}},
+      {t: 2026.29, v: 72, disp: '≈72', date: {zh:'2026 年 4 月', en:'Apr 2026'}, note: {zh:'约值', en:'Approximate'}},
+      {t: 2026.53, v: 72.5, date: {zh:'2026 年 7 月', en:'Jul 2026'}, note: {zh:'比疫情前低 27.5%', en:'27.5% below pre-pandemic'}},
+      {t: 2026.62, v: 74.4, date: {zh:'2026 年 8 月', en:'Aug 2026'}, note: {zh:'二手转述', en:'Secondary report'}},
+      {t: 2026.81, v: 80.8, date: {zh:'2026 年 10 月 23 日', en:'Oct 23, 2026'}, note: {zh:'同比约 +24%；71% 的增量来自资深岗位（二手转述）', en:'~+24% YoY; 71% of gains from senior roles (secondary report)'}, lab: {dy: -12, anchor: 'end', dx: 2}}
+    ]
+  });
+  divBars(document.getElementById('c-canaries'), {
+    title: {zh:'22–25 岁就业变化', en:'Employment change, ages 22–25'},
+    min: -25, max: 15, ticks: [-20, -10, 0, 10],
+    rows: [
+      {label: {zh:'AI 暴露度最低的职业', en:'Least AI-exposed jobs'}, value: 10, note: {zh:'暴露度最低的三组职业', en:'Three least-exposed quintiles'}},
+      {label: {zh:'AI 暴露度最高的职业', en:'Most AI-exposed jobs'}, value: -11, note: {zh:'暴露度最高的两组职业；相对差距约 19%', en:'Two most-exposed quintiles; relative gap ~19%'}},
+      {label: {zh:'软件开发者（较 2022 峰值）', en:'Software developers (vs 2022 peak)'}, value: -20, approx: true, note: {zh:'"近 20%"，来自 2025 年版本', en:'"Nearly 20%", from the 2025 version'}}
+    ]
+  });
+  columnChart(document.getElementById('c-agri'), {
+    title: {zh:'农业就业占比', en:'Farm share of workforce'},
+    cats: [{zh:'1900', en:'1900'}, {zh:'1945', en:'1945'}, {zh:'2000', en:'2000'}],
+    series: [{name: {zh:'农业就业占比', en:'Farm share'}, color: 'var(--s1)', values: [41, 16, 1.9]}],
+    min: 0, max: 50, ticks: [0, 10, 20, 30, 40, 50], tickFmt: function(v){ return v + '%'; }, valFmt: function(v){ return v + '%'; }, height: 220
+  });
+  columnChart(document.getElementById('c-enroll'), {
+    title: {zh:'在读人数同比变化', en:'Enrollment change YoY'},
+    cats: [{zh:'2025 年秋', en:'Fall 2025'}, {zh:'2026 年秋\n（初步）', en:'Fall 2026\n(prelim.)'}], catLines: 2,
+    series: [
+      {name: {zh:'本科（四年制）', en:'Undergrad (4-year)'}, color: 'var(--s1)', values: [-8.1, -12.4]},
+      {name: {zh:'研究生', en:'Graduate'}, color: 'var(--s2)', values: [-14.0, -10.4]}
+    ],
+    min: -16, max: 0, ticks: [0, -4, -8, -12, -16], tickFmt: function(v){ return v + '%'; }, valFmt: function(v){ return v.toFixed(1) + '%'; }, legend: 'enroll', height: 230, gap: 24
+  });
+  columnChart(document.getElementById('c-intern'), {
+    title: {zh:'每个实习岗位的申请人数', en:'Applicants per internship listing'},
+    cats: [{zh:'2023–24 学年', en:'2023–24'}, {zh:'2024–25 学年', en:'2024–25'}],
+    series: [{name: {zh:'平均申请人数', en:'Avg applicants'}, color: 'var(--s1)', values: [62, 109]}],
+    min: 0, max: 120, ticks: [0, 30, 60, 90, 120], tickFmt: String, valFmt: String, height: 230
+  });
+  columnChart(document.getElementById('c-code'), {
+    title: {zh:'Google 新代码中 AI 生成比例', en:"AI share of Google's new code"},
+    cats: [{zh:'2024 年 10 月', en:'Oct 2024'}, {zh:'2025 年底', en:'Late 2025'}, {zh:'2026 年 4 月', en:'Apr 2026'}],
+    series: [{name: {zh:'AI 生成比例', en:'AI-generated share'}, color: 'var(--s1)', values: [25, 50, 75]}],
+    min: 0, max: 100, ticks: [0, 25, 50, 75, 100], tickFmt: function(v){ return v + '%'; }, valFmt: function(v){ return (v === 25 ? '>' : '') + v + '%'; }, height: 230
+  });
+  var per = [90, 95, 98, 99, 99.5];
+  columnChart(document.getElementById('c-reliab'), {
+    title: {zh:'20 步任务成功率', en:'20-step task success'},
+    cats: per.map(function(p){ return {zh: '单步\n' + p + '%', en: 'per step\n' + p + '%'}; }), catLines: 2,
+    series: [{name: {zh:'端到端成功率', en:'End-to-end success'}, color: 'var(--s1)', values: per.map(function(p){ return Math.round(Math.pow(p/100, 20) * 100); })}],
+    min: 0, max: 100, ticks: [0, 25, 50, 75, 100], tickFmt: function(v){ return v + '%'; }, valFmt: function(v){ return v + '%'; }, height: 240
+  });
+  rangeChart(document.getElementById('c-human'), {
+    title: {zh:'人类环节能撑多久', en:'How long human layers last'},
+    x0: 2026, x1: 2060,
+    rows: [
+      {label: {zh:'写代码、调试、常规架构', en:'Coding, debugging, routine design'}, a: 2028, b: 2031, note: {zh:'2–5 年内大部分会被自动化，正在发生', en:'Mostly automated within 2–5 years; already underway'}},
+      {label: {zh:'定义要做什么（需求与判断）', en:'Deciding what to build'}, a: 2031, b: 2041, note: {zh:'5–15 年，不确定性最大', en:'5–15 years; most uncertain'}},
+      {label: {zh:'验证无法自动验证的东西', en:'Verifying what can’t be auto-checked'}, a: 2031, b: 2041, note: {zh:'安全、合规、与物理世界的耦合', en:'Safety, compliance, coupling with the physical world'}},
+      {label: {zh:'集成与组织摩擦', en:'Integration & organizational friction'}, a: 2036, b: 2050, note: {zh:'靠组织惯性，而不是 AI 能力不够', en:'Rests on organizational inertia, not AI limits'}},
+      {label: {zh:'问责（签字、法律责任）', en:'Accountability (sign-off, liability)'}, a: 2046, b: 2060, note: {zh:'可能持续几十年，但每单位产出需要的人越来越少', en:'May last decades, but fewer people per unit of output'}}
+    ]
+  });
+  var dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  segBars(document.getElementById('c-scen'), {
+    title: {zh:'情景概率', en:'Scenario probabilities'},
+    names: [
+      {short: 'A', name: {zh:'弹性扩张', en:'Expansion'}},
+      {short: 'B', name: {zh:'渐进压缩', en:'Gradual'}},
+      {short: 'C', name: {zh:'快速替代', en:'Rapid'}},
+      {short: 'D', name: {zh:'崩塌', en:'Collapse'}}
+    ],
+    colors: ['var(--o1)', 'var(--o2)', 'var(--o3)', 'var(--o4)'],
+    colorsResolved: [cssVar('--o1'), cssVar('--o2'), cssVar('--o3'), cssVar('--o4')],
+    inkDark: [true, false, false, false],
+    rows: [
+      {label: '2030', parts: [{v: 25, range: '≥100'}, {v: 47, range: '85–100'}, {v: 25, range: '60–85'}, {v: 3, range: '<60'}]},
+      {label: '2035', parts: [{v: 15, range: '≥100'}, {v: 35, range: '75–100'}, {v: 35, range: '45–75'}, {v: 15, range: '<45'}]}
+    ]
+  });
+}
+
+/* ---------- planner ---------- */
+var YEARS = [
+  {id: 'y1', zh: '大一', en: 'Freshman'}, {id: 'y2', zh: '大二', en: 'Sophomore'},
+  {id: 'y3', zh: '大三', en: 'Junior'}, {id: 'y4', zh: '大四', en: 'Senior'},
+  {id: 'gr', zh: '研究生 / 应届', en: 'Grad student / new grad'}
+];
+var DIRS = [
+  {id: 'ai', zh: 'AI / 机器学习系统', en: 'AI / ML systems',
+    why: {zh:'近期需求最旺，2026 年回升的岗位里 37% 标题带 AI', en:'Hottest near-term demand; 37% of 2026 posting gains were AI-titled'},
+    pair: {zh:'数学、分布式系统、评测方法', en:'Math, distributed systems, evaluation'},
+    risk: {zh:'这一层本身也在被自动化，红利窗口可能只有几年', en:'This layer is being automated too; the window may be a few years'},
+    acts: [{zh:'用开源模型做一个有评测指标的小项目，写清楚方法和结果', en:'Build a small project on an open model with real evaluation metrics, and write up method and results'},
+           {zh:'选修分布式系统或 GPU 编程，理解推理成本从哪来', en:'Take distributed systems or GPU programming; learn where inference cost comes from'}]},
+  {id: 'sec', zh: '安全', en: 'Security',
+    why: {zh:'对抗性强、出错代价高，需要有人负责', en:'Adversarial, costly when wrong, needs someone accountable'},
+    pair: {zh:'系统底层、网络、合规', en:'Systems internals, networking, compliance'},
+    risk: {zh:'常规扫描和修复会被 AI 接管', en:'Routine scanning and patching will be automated'},
+    acts: [{zh:'参加 CTF 比赛，并整理成公开的解题记录', en:'Compete in CTFs and publish write-ups'},
+           {zh:'考一个入门安全认证，或参与学校的安全研究组', en:'Earn an entry security cert or join a campus security research group'}]},
+  {id: 'robo', zh: '机器人 / 嵌入式 / 硬件', en: 'Robotics / embedded / hardware',
+    why: {zh:'受制造、成本和安全认证约束，自动化得晚', en:'Bound by manufacturing, cost and safety certification, so automated later'},
+    pair: {zh:'电子工程、机械、控制理论', en:'EE, mechanical engineering, controls'},
+    risk: {zh:'行业规模小，岗位集中在少数地区和公司', en:'Smaller field; jobs concentrated in few places and firms'},
+    acts: [{zh:'加入机器人或无人机竞赛队，做出能动的东西', en:'Join a robotics or drone team and build something that moves'},
+           {zh:'辅修电子工程或机械，补齐硬件基础', en:'Minor in EE or mechanical engineering'}]},
+  {id: 'reg', zh: '受监管行业（医疗/金融/国防/政府）', en: 'Regulated industries (health/finance/defense/gov)',
+    why: {zh:'问责、合规和资质要求会留下必须由人担任的岗位', en:'Accountability, compliance and clearance keep human-required roles'},
+    pair: {zh:'行业法规知识；美国公民可考虑安全许可', en:'Domain regulations; security clearance if eligible'},
+    risk: {zh:'节奏慢、流程多，但这正是它耐久的原因', en:'Slower and process-heavy — which is why it lasts'},
+    acts: [{zh:'找一份医院、银行或政府部门的实习，哪怕不是纯开发岗', en:'Intern at a hospital, bank or agency, even if not pure dev work'},
+           {zh:'选一门行业相关课程，如医疗信息学或金融监管', en:'Take a domain course such as health informatics or financial regulation'}]},
+  {id: 'dom', zh: '领域交叉（生物/金融/能源/制造）', en: 'Domain crossover (bio/finance/energy/manufacturing)',
+    why: {zh:'领域判断是 AI 最晚接管的能力之一', en:'Domain judgment is among the last things AI takes over'},
+    pair: {zh:'双学位或辅修；跟领域教授做研究', en:'Double major or minor; research with domain faculty'},
+    risk: {zh:'两头都要学，前期投入大', en:'You must learn both sides; heavy upfront investment'},
+    acts: [{zh:'选定一个领域，修完它的核心入门课', en:'Pick one domain and complete its core intro sequence'},
+           {zh:'联系一位该领域教授，提出用 AI 工具帮实验室解决一个具体问题', en:'Approach a professor in that field offering to solve one concrete lab problem with AI tools'}]},
+  {id: 'own', zh: '创业 / 独立做产品', en: 'Founding / indie products',
+    why: {zh:'一人公司减少的是雇员岗位，增加的是所有者位置', en:'One-person companies cut employee roles but add owner positions'},
+    pair: {zh:'销售、设计、财务基础', en:'Sales, design, basic finance'},
+    risk: {zh:'收入不稳定，多数尝试会失败；要控制成本', en:'Unstable income; most attempts fail — keep costs low'},
+    acts: [{zh:'做一个有真实用户的小产品，争取第一笔付费', en:'Ship a small product with real users and get the first paying customer'},
+           {zh:'参加学校创业课程或孵化器，学习找客户', en:'Join a campus entrepreneurship program or incubator to learn customer discovery'}]},
+  {id: 'pivot', zh: '转向量化/产品/数据/咨询', en: 'Pivot: quant/product/data/consulting',
+    why: {zh:'CS 训练的量化和系统思维可以迁移', en:'CS-trained quantitative and systems thinking transfers'},
+    pair: {zh:'统计、沟通、商业理解', en:'Statistics, communication, business sense'},
+    risk: {zh:'这些岗位同样受 AI 影响，只是节奏不同', en:'These roles face AI too, on a different timeline'},
+    acts: [{zh:'修统计或计量经济学，做一个公开的数据分析项目', en:'Take statistics or econometrics and publish a data-analysis project'},
+           {zh:'找一位做产品或咨询的校友聊一次，了解真实日常', en:'Talk to one alum in product or consulting about their actual day'}]}
+];
+var YEAR_ACTS = {
+  y1: [{zh:'第一学期就开始投面向低年级的实习项目', en:'Apply to freshman-focused internship programs in your first semester'},
+       {zh:'每周用 AI 编程工具做一个小东西，养成习惯', en:'Build one small thing a week with AI coding tools'},
+       {zh:'修一门 CS 以外、你真正感兴趣的领域课', en:'Take one non-CS course in a field you genuinely care about'}],
+  y2: [{zh:'找一位教授做研究，或加入有真实用户的学生项目', en:'Join faculty research or a student project with real users'},
+       {zh:'确定辅修或交叉领域', en:'Commit to a minor or crossover field'},
+       {zh:'准备暑期实习：至少投 50 份，并做模拟面试', en:'Prep for summer internships: 50+ applications and mock interviews'}],
+  y3: [{zh:'把暑期实习当作最重要的目标，争取拿到全职录用', en:'Make this summer’s internship your top goal and aim for a return offer'},
+       {zh:'准备一个能讲清楚的作品：你和 AI 一起做的、有人在用的东西', en:'Have one showcase: something you and AI built that people use'},
+       {zh:'列出 B 计划方向，各投几份', en:'List Plan B directions and apply to a few in each'}],
+  y4: [{zh:'秋季招聘季开始前就投完第一轮', en:'Finish your first round of applications before fall recruiting peaks'},
+       {zh:'不要只看大型科技公司：大部分开发者受雇于非科技公司', en:'Look beyond big tech: most developers work outside tech companies'},
+       {zh:'读研只在目标明确时考虑，算清楚费用和收益', en:'Consider grad school only with a clear target; do the cost math'}],
+  gr: [{zh:'第一份工作优先选能接触真实客户和业务决策的岗位', en:'Prefer a first job close to real customers and business decisions'},
+       {zh:'在前 5 年里争取对一块业务或系统负完整责任', en:'Within 5 years, aim to fully own a product area or system'},
+       {zh:'每年复盘一次：我的工作里有多少已经被 AI 做了？', en:'Review yearly: how much of my job does AI already do?'}]
+};
+var ROADMAP = [
+  {id: 'r1', t: {zh:'大一', en:'Year 1'}, g: {zh:'建立习惯，开始探索', en:'Build habits, start exploring'}, items: [
+    {zh:'熟练掌握至少一个 AI 编程工具', en:'Get fluent with at least one AI coding tool'},
+    {zh:'投面向低年级的实习项目', en:'Apply to freshman internship programs'},
+    {zh:'修一门 CS 以外的领域课', en:'Take one non-CS domain course'},
+    {zh:'加入一个做实际项目的社团或团队', en:'Join a club or team that ships real projects'}]},
+  {id: 'r2', t: {zh:'大二', en:'Year 2'}, g: {zh:'选定交叉方向', en:'Pick a crossover direction'}, items: [
+    {zh:'确定辅修或第二专业', en:'Choose a minor or second major'},
+    {zh:'加入教授的研究组', en:'Join a faculty research group'},
+    {zh:'上线一个有真实用户的项目', en:'Ship a project with real users'},
+    {zh:'拿到第一份实习或研究职位', en:'Land a first internship or research position'}]},
+  {id: 'r3', t: {zh:'大三', en:'Year 3'}, g: {zh:'拿到关键实习', en:'Land the key internship'}, items: [
+    {zh:'暑期实习争取全职录用', en:'Convert a summer internship into a return offer'},
+    {zh:'在一个领域积累可展示的深度', en:'Build demonstrable depth in one domain'},
+    {zh:'准备 B 计划方向的简历版本', en:'Prepare a résumé version for Plan B'},
+    {zh:'建立 5–10 位业内联系人', en:'Build 5–10 industry contacts'}]},
+  {id: 'r4', t: {zh:'大四', en:'Year 4'}, g: {zh:'进门', en:'Get in'}, items: [
+    {zh:'秋招前完成第一轮投递', en:'Finish first-round applications before fall peak'},
+    {zh:'投递范围覆盖非科技公司和受监管行业', en:'Include non-tech and regulated-industry employers'},
+    {zh:'把作品集整理成一页能讲清楚的故事', en:'Turn your portfolio into one clear story'},
+    {zh:'算清楚读研的成本和收益', en:'Do the math on grad school'}]},
+  {id: 'r5', t: {zh:'毕业后 1–5 年', en:'Years 1–5 after graduation'}, g: {zh:'用 AI 把 10 年压缩到 5 年', en:'Compress 10 years into 5 with AI'}, items: [
+    {zh:'尽早对一块业务或系统负完整责任', en:'Own a product area or system end to end, early'},
+    {zh:'深入了解所在行业的客户和规则', en:'Learn your industry’s customers and rules deeply'},
+    {zh:'保持低债务和一定储蓄，为转向留余地', en:'Keep debt low and savings up, to leave room to pivot'},
+    {zh:'每年评估一次：我的位置离四类"仍需要人的位置"有多近', en:'Yearly: how close am I to the four human-needed positions?'}]}
+];
+
+function chip(group, item, pressed, onClick){
+  var b = document.createElement('button'); b.type = 'button'; b.className = 'chip';
+  b.textContent = tr(item); b.setAttribute('aria-pressed', String(pressed));
+  b.addEventListener('click', onClick); group.appendChild(b);
+}
+function checklistItem(ul, key, text){
+  var li = document.createElement('li'), lab = document.createElement('label');
+  var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = !!LS.get('chk:' + key, false);
+  var sp = document.createElement('span'); sp.textContent = text;
+  cb.addEventListener('change', function(){ LS.set('chk:' + key, cb.checked); updateProgress(); });
+  lab.appendChild(cb); lab.appendChild(sp); li.appendChild(lab); ul.appendChild(li);
+}
+function renderPlanner(){
+  var year = LS.get('year', null), dirs = LS.get('dirs', []);
+  var gy = document.querySelector('[data-group="year"]'), gd = document.querySelector('[data-group="dir"]');
+  gy.replaceChildren(); gd.replaceChildren();
+  YEARS.forEach(function(y){ chip(gy, y, year === y.id, function(){ LS.set('year', year === y.id ? null : y.id); renderPlanner(); }); });
+  DIRS.forEach(function(d){ var on = dirs.indexOf(d.id) >= 0; chip(gd, d, on, function(){ var nd = on ? dirs.filter(function(x){ return x !== d.id; }) : dirs.concat(d.id); LS.set('dirs', nd); renderPlanner(); }); });
+  var out = document.getElementById('plan-out'); out.replaceChildren();
+  if (!year && !dirs.length){
+    var p = document.createElement('p'); p.className = 'empty';
+    p.textContent = tr({zh:'选择年级和方向后，这里会生成你接下来 90 天的行动清单。', en:'Pick your year and directions to get a 90-day action list here.'});
+    out.appendChild(p); return;
+  }
+  var h = document.createElement('h4'); h.textContent = tr({zh:'你接下来 90 天的行动清单', en:'Your next 90 days'}); out.appendChild(h);
+  var ul = document.createElement('ul'); ul.className = 'checklist';
+  checklistItem(ul, 'plan:core1', tr({zh:'用 AI 工具独立完成一个完整的小项目，并写下你在哪些地方纠正了 AI', en:'Finish one complete small project with AI tools, noting where you had to correct the AI'}));
+  if (year) YEAR_ACTS[year].forEach(function(a, i){ checklistItem(ul, 'plan:' + year + i, tr(a)); });
+  dirs.forEach(function(id){ var d = DIRS.filter(function(x){ return x.id === id; })[0]; if (d) d.acts.forEach(function(a, i){ checklistItem(ul, 'plan:' + id + i, tr(a)); }); });
+  out.appendChild(ul);
+  var reset = document.createElement('button'); reset.type = 'button'; reset.className = 'btn';
+  reset.textContent = tr({zh:'清空选择', en:'Clear choices'});
+  reset.addEventListener('click', function(){ LS.set('year', null); LS.set('dirs', []); renderPlanner(); });
+  out.appendChild(reset);
+}
+function renderDirTable(){
+  var tb = document.getElementById('dir-table'); tb.replaceChildren();
+  DIRS.forEach(function(d){
+    var trEl = document.createElement('tr');
+    [tr(d), tr(d.why), tr(d.pair), tr(d.risk)].forEach(function(v, i){ var c = document.createElement('td'); if (i === 0){ var b = document.createElement('b'); b.textContent = v; c.appendChild(b); } else c.textContent = v; trEl.appendChild(c); });
+    tb.appendChild(trEl);
+  });
+}
+function renderRoadmap(){
+  var wrap = document.getElementById('roadmap'); wrap.replaceChildren();
+  ROADMAP.forEach(function(s){
+    var card = document.createElement('div'); card.className = 'stage'; card.dataset.stage = s.id;
+    var h = document.createElement('h4'); h.textContent = tr(s.t);
+    var g = document.createElement('p'); g.className = 'goal'; g.textContent = tr(s.g);
+    var pr = document.createElement('div'); pr.className = 'progress'; pr.appendChild(document.createElement('i'));
+    var ul = document.createElement('ul'); ul.className = 'checklist';
+    s.items.forEach(function(it, i){ checklistItem(ul, s.id + ':' + i, tr(it)); });
+    card.append(h, g, pr, ul); wrap.appendChild(card);
+  });
+  updateProgress();
+}
+function updateProgress(){
+  document.querySelectorAll('.stage').forEach(function(card){
+    var boxes = card.querySelectorAll('input[type=checkbox]'), n = 0;
+    boxes.forEach(function(b){ if (b.checked) n++; });
+    card.querySelector('.progress > i').style.width = (boxes.length ? n / boxes.length * 100 : 0) + '%';
+  });
+}
+
+/* ---------- render ---------- */
+function renderAll(){ hideTip(); charts(); renderPlanner(); renderDirTable(); renderRoadmap(); }
+var initial = LS.get('lang', null) || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+var lastW = 0, rt = null;
+window.addEventListener('resize', function(){
+  var w = document.querySelector('.plot').clientWidth;
+  if (Math.abs(w - lastW) < 8) return; lastW = w;
+  clearTimeout(rt); rt = setTimeout(function(){ hideTip(); charts(); }, 120);
+});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ charts(); });
+setLang(initial);
+lastW = document.querySelector('.plot').clientWidth;
+})();
+</script>
+</body>
+</html>
