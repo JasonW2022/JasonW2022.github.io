@@ -170,6 +170,63 @@ ul.tight li{margin:4px 0}
 footer{padding:34px 0 60px;color:var(--ink-2);font-size:13.5px}
 footer ol{padding-left:20px;margin:6px 0}
 footer li{margin:3px 0;word-break:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 6px}
+.flow .step{font-size:14px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--surface-2);border:1px solid var(--grid)}
+.flow .s-trend{background:var(--accent-bg);color:var(--accent);border-color:transparent}
+.flow .s-out{background:var(--accent);color:#fff;border-color:transparent}
+.flow .arr,.flow .plus{color:var(--ink-3);font-weight:700}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.btn[disabled]{opacity:.4;cursor:default}
+.q-steps{display:flex;gap:6px;flex-wrap:wrap}
+.q-steps button{all:unset;cursor:pointer;font-size:13px;padding:5px 10px;border-radius:999px;border:1px solid var(--grid);color:var(--ink-2);display:inline-flex;align-items:center;gap:6px}
+.q-steps button[aria-selected="true"]{border-color:var(--accent);color:var(--accent);font-weight:650}
+.q-steps button .ok{width:16px;height:16px;border-radius:50%;background:var(--fact-bg);color:var(--fact);font-size:11px;display:grid;place-items:center}
+.q-steps button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.q-meta{font-size:13px;color:var(--ink-2);margin:2px 0 6px}
+.q-item{padding:12px 0;border-bottom:1px solid var(--grid)}
+.q-item:last-child{border-bottom:none}
+.q-text{font-size:15px;margin-bottom:8px}
+.q-text .qn{color:var(--ink-3);font-size:12px;margin-right:6px;font-variant-numeric:tabular-nums}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:420px}
+.scale label{position:relative;cursor:pointer}
+.scale input{position:absolute;opacity:0;width:1px;height:1px}
+.scale span{display:grid;place-items:center;height:36px;border-radius:9px;border:1px solid var(--axis);font-size:14px;font-weight:600;color:var(--ink-2);background:var(--surface)}
+.scale input:checked + span{background:var(--accent);border-color:var(--accent);color:#fff}
+.scale input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+.scale-ends{display:flex;justify-content:space-between;max-width:420px;font-size:11.5px;color:var(--ink-3);margin-top:4px}
+.q-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.q-page{font-size:13px;color:var(--ink-3)}
+.pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:8px}
+.pick{all:unset;cursor:pointer;border:1px solid var(--axis);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;background:var(--surface)}
+.pick b{display:block;font-size:14.5px}
+.pick small{color:var(--ink-2)}
+.pick[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-bg)}
+.pick[aria-pressed="true"] .rank{background:var(--accent);color:#fff}
+.pick .rank{float:right;width:22px;height:22px;border-radius:50%;background:var(--surface-2);font-size:12px;font-weight:700;display:grid;place-items:center;color:var(--ink-3)}
+.pick:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.res-head{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;margin-bottom:4px}
+.res-code{font-size:34px;font-weight:700;letter-spacing:.08em}
+.match{border:1px solid var(--ring);border-radius:12px;padding:14px;margin-top:10px;background:var(--surface)}
+.match .mh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.match .mh b{font-size:16px}
+.match .score{font-size:13px;color:var(--ink-2);white-space:nowrap}
+.meter{height:6px;border-radius:6px;background:var(--surface-2);margin:6px 0 8px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:6px}
+.why{font-size:13.5px;color:var(--ink-2);margin:0 0 6px}
+.xmap{display:grid;gap:10px;grid-template-columns:1fr;margin-top:12px}
+@media (min-width:760px){.xmap{grid-template-columns:1fr 1fr}}
+.xcard{background:var(--surface);border:1px solid var(--ring);border-radius:12px;box-shadow:var(--shadow)}
+.xcard summary{cursor:pointer;list-style:none;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+.xcard summary::-webkit-details-marker{display:none}
+.xcard .codes{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.xcard .code{font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:3px 6px;border-radius:6px;background:var(--surface-2);color:var(--ink-2)}
+.xcard .xt{font-weight:650;font-size:15px}
+.xcard .xs{font-size:13px;color:var(--ink-2)}
+.xcard .xb{padding:0 14px 14px;font-size:14px}
+.xcard .xb dt{font-weight:650;font-size:12.5px;color:var(--ink-2);margin-top:8px}
+.xcard .xb dd{margin:2px 0 0}
+.xcard[open] summary .chev{transform:rotate(90deg)}
+.chev{transition:transform .15s;color:var(--ink-3)}
 #tip{position:fixed;z-index:50;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--ring);box-shadow:0 6px 24px rgba(0,0,0,.16);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.45;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .1s,transform .1s}
 #tip.on{opacity:1;transform:none}
 #tip .tt-title{color:var(--ink-2);font-size:12px;margin-bottom:4px}
@@ -202,6 +259,7 @@ footer li{margin:3px 0;word-break:break-word}
       <a href="#gates"><span class="zh">三道门</span><span class="en">Three gates</span></a>
       <a href="#scenarios"><span class="zh">情景预测</span><span class="en">Scenarios</span></a>
       <a href="#plan"><span class="zh">职业规划</span><span class="en">Career plan</span></a>
+      <a href="#fit"><span class="zh">测评找方向</span><span class="en">Find your fit</span></a>
       <a href="#signals"><span class="zh">关注信号</span><span class="en">Signals</span></a>
       <a href="#sources"><span class="zh">来源</span><span class="en">Sources</span></a>
     </nav>
@@ -225,7 +283,7 @@ footer li{margin:3px 0;word-break:break-word}
     <li><span class="n">3</span><div><span class="zh"><b>主情景：到 2035 年，美国软件工程岗位比 2025 年少约 25–30%，入门岗位降幅可能超过一半。</b>到 2035 年"接近归零"的概率低于 5%，但在 30–40 年的尺度上，这是一个真实的可能。<span class="tag op">意见 · 中等置信</span></span><span class="en"><b>Base case: by 2035, US software-engineering jobs are ~25–30% below 2025, with entry-level roles down by half or more.</b> "Near zero" by 2035 is under 5% likely — but over 30–40 years it is a real possibility. <span class="tag op">Opinion · medium confidence</span></span></div></li>
     <li><span class="n">4</span><div><span class="zh"><b>CS 入学人数在下降，但缓解不了 2029 届的竞争。</b>入学减少要到 2030 年以后才会体现在毕业生数量上。<span class="tag fact">事实 + 推断</span></span><span class="en"><b>CS enrollment is falling, but that won't ease competition for the class of 2029.</b> Smaller entering classes only show up as fewer graduates after 2030. <span class="tag fact">Fact + inference</span></span></div></li>
     <li><span class="n">5</span><div><span class="zh"><b>CS 学位作为"软件工程师职业阶梯入场券"的价值在下降；作为"在任何领域指挥和检验 AI 的能力"的价值仍在。</b><span class="tag op">意见</span></span><span class="en"><b>A CS degree is losing value as a ticket onto the software-engineer career ladder, but keeps value as the skill to direct and check AI in any field.</b> <span class="tag op">Opinion</span></span></div></li>
-    <li><span class="n">6</span><div><span class="zh"><b>规划的核心：用 AI 把 10 年的成长压缩到 5 年，并尽早向四类仍需要人的位置靠拢：</b>为结果负责、领域判断、所有者（客户、渠道、资本）、物理世界。<span class="tag op">意见</span></span><span class="en"><b>The planning core: use AI to compress 10 years of growth into 5, and move early toward four kinds of positions that still need people:</b> accountability, domain judgment, ownership (customers, distribution, capital), and the physical world. <span class="tag op">Opinion</span></span></div></li>
+    <li><span class="n">6</span><div><span class="zh"><b>规划的核心：先顺应趋势，再结合自己的兴趣、性格和专长选方向；用 AI 把 10 年的成长压缩到 5 年，并尽早向四类仍需要人的位置靠拢：</b>为结果负责、领域判断、所有者（客户、渠道、资本）、物理世界。页面下方有内嵌测评帮你找方向。<span class="tag op">意见</span></span><span class="en"><b>The planning core: follow the trend, then choose a direction that fits your interests, personality and strengths; use AI to compress 10 years of growth into 5, and move early toward four kinds of positions that still need people:</b> accountability, domain judgment, ownership (customers, distribution, capital), and the physical world. A built-in assessment below helps you find your fit. <span class="tag op">Opinion</span></span></div></li>
   </ol>
   <div class="legend-tags">
     <span><span class="tag fact" style="margin:0 6px 0 0">事实 Fact</span><span class="zh">有一手来源</span><span class="en">primary source</span></span>
@@ -399,6 +457,79 @@ footer li{margin:3px 0;word-break:break-word}
     <div class="pos"><div class="ic">⚙</div><h4><span class="zh">物理世界</span><span class="en">The physical world</span></h4><p><span class="zh">机器人、硬件、能源、现场部署。受制造和安全认证约束，被自动化得晚，但最终也会。</span><span class="en">Robotics, hardware, energy, field deployment. Bound by manufacturing and safety certification, so automated later — but eventually too.</span></p></div>
   </div>
 
+  <!-- ===== FIT: method ===== -->
+  <h3 id="fit"><span class="zh">找到适合自己的方向：兴趣、性格、价值观、专长</span><span class="en">Finding your fit: interests, personality, values, strengths</span></h3>
+  <div class="card">
+    <div class="flow" aria-label="framework">
+      <span class="step s-trend"><span class="zh">顺应趋势</span><span class="en">Follow the trend</span></span><span class="arr">→</span>
+      <span class="step"><span class="zh">兴趣</span><span class="en">Interests</span></span><span class="plus">+</span>
+      <span class="step"><span class="zh">擅长</span><span class="en">Strengths</span></span><span class="plus">+</span>
+      <span class="step"><span class="zh">性格</span><span class="en">Personality</span></span><span class="plus">+</span>
+      <span class="step"><span class="zh">价值观</span><span class="en">Values</span></span><span class="arr">→</span>
+      <span class="step s-out"><span class="zh">CS + X 方向</span><span class="en">CS + X direction</span></span>
+    </div>
+    <p style="margin:12px 0 0"><span class="zh">这个思路对应职业心理学里最主流的"人–环境匹配"理论：<b>工作满意度</b>取决于工作能否满足你看重的东西，<b>工作表现</b>取决于你的能力能否满足工作要求。AI 时代多加一道过滤：这个方向在行业里，哪些岗位靠近"仍然需要人的位置"。</span><span class="en">This mirrors the most established idea in career psychology, person–environment fit: <b>satisfaction</b> depends on whether a job gives you what you value, and <b>performance</b> on whether your abilities meet its demands. The AI era adds one filter: within a field, which roles sit near the positions that still need people.</span></p>
+  </div>
+
+  <div class="card tscroll">
+    <table class="data">
+      <thead><tr><th><span class="zh">维度</span><span class="en">Dimension</span></th><th><span class="zh">用什么方法</span><span class="en">Method</span></th><th><span class="zh">证据强度</span><span class="en">Evidence</span></th></tr></thead>
+      <tbody>
+        <tr><td><b><span class="zh">兴趣</span><span class="en">Interests</span></b></td><td><span class="zh">Holland 六型（RIASEC：实用、研究、艺术、社会、企业、常规）。美国劳工部 O*NET 用的就是这个模型。</span><span class="en">Holland's six types (RIASEC: Realistic, Investigative, Artistic, Social, Enterprising, Conventional) — the model behind the US Labor Department's O*NET.</span></td><td><span class="tag fact" style="margin:0"><span class="zh">强</span><span class="en">Strong</span></span> <span class="zh">兴趣与职业的匹配度和工作表现相关（r≈0.32）</span><span class="en">Interest–job fit correlates with performance (r≈0.32)</span></td></tr>
+        <tr><td><b><span class="zh">性格</span><span class="en">Personality</span></b></td><td><span class="zh">大五人格：外向性、宜人性、尽责性、情绪稳定性、开放性</span><span class="en">Big Five: extraversion, agreeableness, conscientiousness, emotional stability, openness</span></td><td><span class="tag inf" style="margin:0"><span class="zh">中等</span><span class="en">Moderate</span></span> <span class="zh">尽责性对各类工作表现都有预测力，但效应不大。用来选工作环境，不决定命运</span><span class="en">Conscientiousness predicts performance across jobs, modestly. Use it to pick environments, not as destiny</span></td></tr>
+        <tr><td><b><span class="zh">价值观</span><span class="en">Values</span></b></td><td><span class="zh">O*NET 六类工作价值观（成就、独立、认可、人际、支持、工作条件），另把收入和稳定单列</span><span class="en">O*NET's six work values (achievement, independence, recognition, relationships, support, working conditions), with income and stability split out</span></td><td><span class="tag inf" style="margin:0"><span class="zh">理论成熟</span><span class="en">Established theory</span></span> <span class="zh">决定你在一份工作里能不能待得久</span><span class="en">Drives whether you stay satisfied</span></td></tr>
+        <tr><td><b><span class="zh">擅长</span><span class="en">Strengths</span></b></td><td><span class="zh">看证据，不靠感觉：哪些课学得好、别人在哪些事上夸你、做什么会忘了时间</span><span class="en">Evidence, not feelings: which courses you excel in, what others praise, what makes you lose track of time</span></td><td><span class="tag op" style="margin:0"><span class="zh">实践共识</span><span class="en">Practitioner consensus</span></span></td></tr>
+      </tbody>
+    </table>
+    <p class="src"><span class="zh"><b>为什么不用 MBTI？</b>它把人分成 16 个固定类型，研究普遍认为它对工作表现几乎没有预测力，重测时类型也常常变化。大五人格给的是连续分数，信度和效度都更好。</span><span class="en"><b>Why not MBTI?</b> It sorts people into 16 fixed types; research generally finds it barely predicts job performance, and retests often change the type. The Big Five gives continuous scores with better reliability and validity.</span></p>
+  </div>
+
+  <div class="note"><span class="zh"><b>还在探索期，测评结果靠得住吗？</b>研究显示，兴趣在 12–18 岁就已经相当稳定，比性格特质还稳定；但 25 岁前仍会有规律地变化。所以：早期的兴趣（比如对经济的兴趣）是值得认真对待的信号，但不必现在定死。比做测评更有效的，是<b>每学期做一个低成本的探索实验</b>，兴趣往往会跟着"做成过的事"一起成长。</span><span class="en"><b>Still exploring — can you trust the results?</b> Research shows interests are already fairly stable at ages 12–18, more stable than personality traits, yet still shift in predictable ways until about 25. So an early interest (say, in economics) is a real signal worth taking seriously, but nothing needs to be locked in. More useful than any test is <b>one cheap exploration experiment per semester</b>; interests tend to grow with the things you've succeeded at.</span></div>
+
+  <!-- ===== FIT: quiz ===== -->
+  <h3><span class="zh">自我定位测评（约 15 分钟）</span><span class="en">Self-assessment (about 15 minutes)</span></h3>
+  <div class="card quiz" id="quiz">
+    <div class="q-steps" id="q-steps" role="tablist"></div>
+    <div class="progress" style="margin-top:12px"><i id="q-prog"></i></div>
+    <div class="q-meta" id="q-meta"></div>
+    <div id="q-body"></div>
+    <div class="q-nav">
+      <button type="button" class="btn" id="q-prev"></button>
+      <span class="q-page" id="q-page"></span>
+      <button type="button" class="btn primary" id="q-next"></button>
+    </div>
+    <p class="src"><span class="zh">答案只保存在你自己的浏览器里，可以随时离开再回来继续。兴趣题来自公有领域的 RIASEC 标记量表（Armstrong、Allison 与 Rounds，2008，Interest Item Pool）；性格题来自公有领域的 IPIP 大五人格 50 题（Goldberg，1992）。中文为本页翻译，未经独立验证。</span><span class="en">Answers stay in your own browser; you can leave and come back anytime. Interest items: public-domain RIASEC Marker scales (Armstrong, Allison &amp; Rounds, 2008, Interest Item Pool). Personality items: public-domain IPIP 50-item Big-Five markers (Goldberg, 1992). The Chinese is this page's own translation and has not been independently validated.</span></p>
+  </div>
+  <div id="q-result"></div>
+
+  <!-- ===== FIT: CS+X map ===== -->
+  <h3 id="xmap-h"><span class="zh">CS + X 职业地图</span><span class="en">CS + X career map</span></h3>
+  <div class="note" style="margin-top:0"><span class="zh"><b>先说一个关键提醒：</b>金融、营销、经济这些领域本身并不比软件工程更安全。它们的入门分析类岗位（初级分析师、行业研究、市场调研、文案、数据分析）同样是 AI 暴露度很高的工作。Revelio Labs 发现，银行业初级岗位自 2022 年起在收缩，资深岗位还在增长，和软件业是同一个模式。BLS 对 2025–35 年的预测：金融分析师 +7%，个人理财顾问 +1%。<b>真正的优势在于选对岗位：</b>靠近客户和信任、对结果负责、掌握决策权，或者用 CS 做别人做不了的事。</span><span class="en"><b>One key caveat first:</b> finance, marketing and economics are not inherently safer than software engineering. Their entry-level analytical roles (junior analyst, industry research, market research, copywriting, data analysis) are also highly AI-exposed. Revelio Labs finds junior banking headcount shrinking since 2022 while senior roles grow — the same pattern as software. BLS projections for 2025–35: financial analysts +7%, personal financial advisors +1%. <b>The edge comes from picking the right role:</b> close to clients and trust, accountable for outcomes, holding decision rights, or using CS to do what others can't.</span></div>
+  <p class="src" style="margin:10px 0 0"><span class="zh">兴趣代码取自 O*NET OnLine 对应职业页面（2026 年 12 月核实）。点击卡片展开详情。</span><span class="en">Interest codes from the matching O*NET OnLine occupation pages (checked December 2026). Tap a card to expand.</span></p>
+  <div class="xmap" id="xmap"></div>
+
+  <h3><span class="zh">每学期一个探索实验</span><span class="en">One exploration experiment per semester</span></h3>
+  <div class="two-col">
+    <div class="card"><b><span class="zh">可以做的实验</span><span class="en">Experiments to try</span></b>
+      <ul class="tight">
+        <li><span class="zh">修一门入门课：经济学原理、公司金融、市场营销、统计</span><span class="en">Take one intro course: economics, corporate finance, marketing, statistics</span></li>
+        <li><span class="zh">加入投资社团或参加模拟投资、案例比赛</span><span class="en">Join an investment club or a stock-pitch / case competition</span></li>
+        <li><span class="zh">给经济或金融教授做研究助理，用你的编程能力帮忙处理数据</span><span class="en">Be a research assistant for an econ or finance professor, using your coding to handle data</span></li>
+        <li><span class="zh">做一次 20 分钟的信息访谈：问一位校友"你一周的工作具体是什么"</span><span class="en">Do a 20-minute informational interview: ask an alum what their week actually looks like</span></li>
+        <li><span class="zh">用公开数据做一个小项目：比如分析一只股票、一个行业或一个营销活动</span><span class="en">Build a small project on public data: analyze a stock, an industry or a marketing campaign</span></li>
+      </ul>
+    </div>
+    <div class="card"><b><span class="zh">三版"五年计划"</span><span class="en">Three five-year plans</span></b>
+      <p style="margin:6px 0 0;font-size:14.5px"><span class="zh">参照斯坦福《Designing Your Life》的方法，写三个完全不同的版本，各画一页：</span><span class="en">Borrowing from Stanford's <i>Designing Your Life</i>, sketch three very different versions, one page each:</span></p>
+      <ul class="tight">
+        <li><span class="zh">版本一：沿着现在的路继续走</span><span class="en">Plan 1: keep going on your current path</span></li>
+        <li><span class="zh">版本二：如果现在这条路突然消失了</span><span class="en">Plan 2: if that path suddenly disappeared</span></li>
+        <li><span class="zh">版本三：如果钱和别人的眼光都不是问题</span><span class="en">Plan 3: if money and others' opinions didn't matter</span></li>
+      </ul>
+      <p style="margin:8px 0 0;font-size:14.5px;color:var(--ink-2)"><span class="zh">然后问自己：哪一版最让我兴奋？哪一版我最有把握？三版之间有没有共同点？共同点往往就是你真正的方向。</span><span class="en">Then ask: which excites me most? Which am I most confident in? What do they share? The overlap is often your real direction.</span></p>
+    </div>
+  </div>
+
   <h3><span class="zh">个性化规划工具</span><span class="en">Personal planner</span></h3>
   <div class="card planner" id="planner">
     <div class="row"><div class="lab"><span class="zh">1. 你现在是</span><span class="en">1. You are a</span></div><div class="chips" data-group="year"></div></div>
@@ -436,6 +567,18 @@ footer li{margin:3px 0;word-break:break-word}
         <li><span class="zh">CS 训练的量化和系统思维可以迁移到量化金融、产品、数据、技术销售、咨询、政策。</span><span class="en">CS-trained quantitative and systems thinking transfers to quant finance, product, data, technical sales, consulting and policy.</span></li>
       </ul>
     </div>
+  </div>
+
+  <h3 id="parents"><span class="zh">给家长</span><span class="en">For parents</span></h3>
+  <div class="card">
+    <ul class="tight" style="margin:0">
+      <li><span class="zh"><b>陪伴探索，不替孩子做决定。</b>自己选的方向，遇到困难时更能坚持。</span><span class="en"><b>Support the exploring; don't make the decision.</b> People persist longer on paths they chose themselves.</span></li>
+      <li><span class="zh"><b>支持低成本的试错。</b>一门课、一个社团、一个暑期项目，试错的代价越早越小。</span><span class="en"><b>Back cheap experiments.</b> A course, a club, a summer project — trial and error is cheapest early.</span></li>
+      <li><span class="zh"><b>关注孩子"做成过的事"，而不只是"说过想做的事"。</b>兴趣会跟着成功经历一起长。</span><span class="en"><b>Notice what your child has actually done well, not just what they say they want.</b> Interests grow with success.</span></li>
+      <li><span class="zh"><b>把测评当作谈话的起点。</b>一起看结果，问"哪些地方像你，哪些不像"，比看分数更有用。</span><span class="en"><b>Use the assessment to start a conversation.</b> Asking "what fits you and what doesn't" beats reading the scores.</span></li>
+      <li><span class="zh"><b>对不确定性保持坦诚。</b>没有人能准确预测 2040 年的职业版图；能做的是保留选择、积累能迁移的能力。</span><span class="en"><b>Be honest about uncertainty.</b> No one can map the 2040 job market; what you can do is keep options open and build transferable skills.</span></li>
+      <li><span class="zh"><b>控制债务和成本。</b>低负担让孩子在需要转向时有余地。</span><span class="en"><b>Keep debt and costs low.</b> A light load leaves room to pivot.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -479,6 +622,13 @@ footer li{margin:3px 0;word-break:break-word}
     <li><a href="https://www.techspot.com/news/112152-google-ai-now-generates-75-new-code-up.html">Google: 75% of new code AI-generated (Apr 2026)</a> · <a href="https://www.techspot.com/news/112408-anthropic-more-than-90-code-now-written-ai.html">Anthropic: 70–90%</a></li>
     <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">Federal Reserve — FOMC statement, Oct 28, 2026</a> · <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm">Dec 10, 2025</a></li>
     <li><a href="https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf?v=14854">USDA ERS — The 20th Century Transformation of U.S. Agriculture and Farm Policy</a></li>
+    <li><a href="https://openpsychometrics.org/tests/RIASEC/">RIASEC Markers (public domain, Interest Item Pool)</a> — Armstrong, P. I., Allison, W., &amp; Rounds, J. (2008). Development and initial validation of brief public domain RIASEC marker scales. <i>Journal of Vocational Behavior</i>, 73, 287–299.</li>
+    <li><a href="https://ipip.ori.org/new_ipip-50-item-scale.htm">IPIP 50-item Big-Five Factor Markers (public domain)</a> — Goldberg, L. R. (1992). <i>Psychological Assessment</i>, 4, 26–42.</li>
+    <li><a href="https://www.onetcenter.org/IP.html">O*NET Interest Profiler</a> · <a href="https://www.onetonline.org/">O*NET OnLine (occupation interest codes)</a></li>
+    <li>Nye, C. D., Su, R., Rounds, J., &amp; Drasgow, F. (2017). Interest congruence and performance: Revisiting recent meta-analytic findings. <i>Journal of Vocational Behavior</i>. · <a href="https://journals.sagepub.com/doi/10.1177/1745691612449021">Nye et al. (2012), <i>Perspectives on Psychological Science</i></a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/16187855/">Low, K. S. D., Yoon, M., Roberts, B. W., &amp; Rounds, J. (2005). The stability of vocational interests from early adolescence to middle adulthood. <i>Psychological Bulletin</i></a></li>
+    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627756/">Kepes &amp; McDaniel (2015) — The validity of conscientiousness in predicting job performance</a></li>
+    <li><a href="https://www.reveliolabs.com/news/ai-and-work/ai-junior-bankers-hiring-data">Revelio Labs — AI and junior bankers (Oct 2026)</a> · <a href="https://www.bls.gov/OOH/business-and-financial/financial-analysts.htm">BLS — Financial Analysts</a> · <a href="https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm">BLS — Personal Financial Advisors</a></li>
   </ol>
   <p><span class="zh">本页内容由 AI 辅助研究与撰写。包含推断与个人判断，已按类型标注，不构成职业、财务或投资建议。</span><span class="en">This page was researched and written with AI assistance. It contains inferences and judgments, labeled by type, and is not career, financial or investment advice.</span></p>
 </footer>
@@ -936,7 +1086,25 @@ var DIRS = [
     risk: {zh:'收入不稳定，多数尝试会失败；要控制成本', en:'Unstable income; most attempts fail — keep costs low'},
     acts: [{zh:'做一个有真实用户的小产品，争取第一笔付费', en:'Ship a small product with real users and get the first paying customer'},
            {zh:'参加学校创业课程或孵化器，学习找客户', en:'Join a campus entrepreneurship program or incubator to learn customer discovery'}]},
-  {id: 'pivot', zh: '转向量化/产品/数据/咨询', en: 'Pivot: quant/product/data/consulting',
+  {id: 'fin', zh: '金融与投资', en: 'Finance & investing',
+    why: {zh:'CS + 金融是稀缺组合；靠近客户信任、风险责任和决策权的岗位更耐久', en:'CS + finance is a scarce mix; roles near client trust, risk ownership and decision rights last longer'},
+    pair: {zh:'公司金融、会计、统计；CFA/CFP/FRM 等资质', en:'Corporate finance, accounting, statistics; CFA/CFP/FRM credentials'},
+    risk: {zh:'初级分析师类岗位同样是 AI 暴露度高的工作', en:'Junior analyst roles are highly AI-exposed too'},
+    acts: [{zh:'加入投资社团，写一份个股或行业研究', en:'Join an investment club and write one stock or industry report'},
+           {zh:'修公司金融或会计入门课', en:'Take intro corporate finance or accounting'}]},
+  {id: 'econ', zh: '经济与政策', en: 'Economics & policy',
+    why: {zh:'计量加编程是现代经济研究的核心；能提出好问题、判断因果的人更耐久', en:'Econometrics plus coding is core to modern economics; those who ask good questions and judge causality last'},
+    pair: {zh:'经济学辅修或双学位、计量经济学', en:'Economics minor or double major, econometrics'},
+    risk: {zh:'岗位总量小，研究岗位多需要硕博', en:'Few jobs; research roles often need a graduate degree'},
+    acts: [{zh:'给经济系教授做研究助理', en:'Be an RA for an economics professor'},
+           {zh:'用 FRED 等公开数据写一篇小分析', en:'Write a short analysis with public data such as FRED'}]},
+  {id: 'mkt', zh: '营销与增长', en: 'Marketing & growth',
+    why: {zh:'懂数据和产品的营销人稀缺；对增长结果负责的岗位更耐久', en:'Marketers who know data and product are scarce; roles accountable for growth last longer'},
+    pair: {zh:'心理学、统计、设计', en:'Psychology, statistics, design'},
+    risk: {zh:'文案和投放执行正在被大量自动化', en:'Copywriting and ad execution are being heavily automated'},
+    acts: [{zh:'帮一个学生组织做一次增长实验并记录数据', en:'Run one growth experiment for a student group and track the data'},
+           {zh:'参加一次营销案例比赛', en:'Enter a marketing case competition'}]},
+  {id: 'pivot', zh: '产品/数据/咨询', en: 'Product / data / consulting',
     why: {zh:'CS 训练的量化和系统思维可以迁移', en:'CS-trained quantitative and systems thinking transfers'},
     pair: {zh:'统计、沟通、商业理解', en:'Statistics, communication, business sense'},
     risk: {zh:'这些岗位同样受 AI 影响，只是节奏不同', en:'These roles face AI too, on a different timeline'},
@@ -965,17 +1133,20 @@ var ROADMAP = [
     {zh:'熟练掌握至少一个 AI 编程工具', en:'Get fluent with at least one AI coding tool'},
     {zh:'投面向低年级的实习项目', en:'Apply to freshman internship programs'},
     {zh:'修一门 CS 以外的领域课', en:'Take one non-CS domain course'},
-    {zh:'加入一个做实际项目的社团或团队', en:'Join a club or team that ships real projects'}]},
+    {zh:'加入一个做实际项目的社团或团队', en:'Join a club or team that ships real projects'},
+    {zh:'完成本页的自我定位测评，挑一个方向做一次信息访谈', en:'Take this page\u2019s self-assessment and do one informational interview in a top match'}]},
   {id: 'r2', t: {zh:'大二', en:'Year 2'}, g: {zh:'选定交叉方向', en:'Pick a crossover direction'}, items: [
     {zh:'确定辅修或第二专业', en:'Choose a minor or second major'},
     {zh:'加入教授的研究组', en:'Join a faculty research group'},
     {zh:'上线一个有真实用户的项目', en:'Ship a project with real users'},
-    {zh:'拿到第一份实习或研究职位', en:'Land a first internship or research position'}]},
+    {zh:'拿到第一份实习或研究职位', en:'Land a first internship or research position'},
+    {zh:'每学期做一个探索实验（一门课、一个社团、一次访谈或一个项目）', en:'Run one exploration experiment each semester (a course, club, interview or project)'}]},
   {id: 'r3', t: {zh:'大三', en:'Year 3'}, g: {zh:'拿到关键实习', en:'Land the key internship'}, items: [
     {zh:'暑期实习争取全职录用', en:'Convert a summer internship into a return offer'},
     {zh:'在一个领域积累可展示的深度', en:'Build demonstrable depth in one domain'},
     {zh:'准备 B 计划方向的简历版本', en:'Prepare a résumé version for Plan B'},
-    {zh:'建立 5–10 位业内联系人', en:'Build 5–10 industry contacts'}]},
+    {zh:'建立 5–10 位业内联系人', en:'Build 5–10 industry contacts'},
+    {zh:'重做一次测评，对比兴趣有没有变化', en:'Retake the assessment and compare how your interests changed'}]},
   {id: 'r4', t: {zh:'大四', en:'Year 4'}, g: {zh:'进门', en:'Get in'}, items: [
     {zh:'秋招前完成第一轮投递', en:'Finish first-round applications before fall peak'},
     {zh:'投递范围覆盖非科技公司和受监管行业', en:'Include non-tech and regulated-industry employers'},
@@ -1052,16 +1223,478 @@ function updateProgress(){
   });
 }
 
+/* ================= self-assessment ================= */
+var RT = ['R','I','A','S','E','C'];
+var RNAME = {R:{zh:'实用型',en:'Realistic'}, I:{zh:'研究型',en:'Investigative'}, A:{zh:'艺术型',en:'Artistic'}, S:{zh:'社会型',en:'Social'}, E:{zh:'企业型',en:'Enterprising'}, C:{zh:'常规型',en:'Conventional'}};
+var RDESC = {R:{zh:'喜欢动手，和工具、机器、实物打交道',en:'Hands-on work with tools, machines and physical things'}, I:{zh:'喜欢研究、分析、解决难题',en:'Researching, analyzing, solving hard problems'}, A:{zh:'喜欢创作、表达、设计',en:'Creating, expressing, designing'}, S:{zh:'喜欢帮助、教导、服务他人',en:'Helping, teaching, serving others'}, E:{zh:'喜欢说服、带领、做生意',en:'Persuading, leading, doing business'}, C:{zh:'喜欢数据、规则和条理',en:'Working with data, rules and order'}};
+var RIA = {
+  R: [['Test the quality of parts before shipment','在出货前检测零件质量'],['Lay brick or tile','砌砖或铺瓷砖'],['Work on an offshore oil-drilling rig','在海上石油钻井平台工作'],['Assemble electronic parts','组装电子零件'],['Operate a grinding machine in a factory','在工厂操作磨床'],['Fix a broken faucet','修理坏掉的水龙头'],['Assemble products in a factory','在工厂组装产品'],['Install flooring in houses','给房屋铺地板']],
+  I: [['Study the structure of the human body','研究人体结构'],['Study animal behavior','研究动物行为'],['Do research on plants or animals','做植物或动物方面的研究'],['Develop a new medical treatment or procedure','开发新的医疗方法或手术流程'],['Conduct biological research','开展生物学研究'],['Study whales and other types of marine life','研究鲸鱼和其他海洋生物'],['Work in a biology lab','在生物实验室工作'],['Make a map of the bottom of an ocean','绘制海底地图']],
+  A: [['Conduct a musical choir','指挥合唱团'],['Direct a play','导演一出话剧'],['Design artwork for magazines','为杂志设计美术作品'],['Write a song','写一首歌'],['Write books or plays','写书或剧本'],['Play a musical instrument','演奏乐器'],['Perform stunts for a movie or television show','为电影或电视节目表演特技'],['Design sets for plays','为话剧设计舞台布景']],
+  S: [['Give career guidance to people','为别人提供职业指导'],['Do volunteer work at a non-profit organization','在非营利组织做志愿者'],['Help people who have problems with drugs or alcohol','帮助有毒品或酒精问题的人'],['Teach an individual an exercise routine','教别人一套锻炼方法'],['Help people with family-related problems','帮助别人处理家庭问题'],['Supervise the activities of children at a camp','在夏令营看管孩子们的活动'],['Teach children how to read','教孩子阅读'],['Help elderly people with their daily activities','帮助老人处理日常生活']],
+  E: [['Sell restaurant franchises to individuals','向个人推销餐厅加盟'],['Sell merchandise at a department store','在百货商店销售商品'],['Manage the operations of a hotel','管理一家酒店的运营'],['Operate a beauty salon or barber shop','经营一家美容院或理发店'],['Manage a department within a large company','管理大公司里的一个部门'],['Manage a clothing store','管理一家服装店'],['Sell houses','卖房子'],['Run a toy store','经营一家玩具店']],
+  C: [['Generate the monthly payroll checks for an office','为办公室制作每月工资单'],['Inventory supplies using a hand-held computer','用手持设备盘点库存'],['Use a computer program to generate customer bills','用电脑程序生成客户账单'],['Maintain employee records','维护员工档案'],['Compute and record statistical and other numerical data','计算并记录统计数据和其他数值'],['Operate a calculator','操作计算器'],["Handle customers' bank transactions",'处理客户的银行业务'],['Keep shipping and receiving records','记录收发货信息']]
+};
+var IORDER = []; for (var k = 1; k <= 8; k++) RT.forEach(function(t){ IORDER.push(t + k); });
+function riaItem(id){ var p = RIA[id[0]][+id.slice(1) - 1]; return {en: p[0], zh: p[1]}; }
+
+/* IPIP 50-item Big-Five markers; factor order per item: E, A, C, N(emotional stability), O */
+var B5I = [
+ ['Am the life of the party.','我是聚会上的活跃人物。',1],['Feel little concern for others.','我很少关心别人。',-1],['Am always prepared.','我总是准备充分。',1],['Get stressed out easily.','我很容易感到压力。',-1],['Have a rich vocabulary.','我的词汇量很丰富。',1],
+ ["Don't talk a lot.",'我话不多。',-1],['Am interested in people.','我对人感兴趣。',1],['Leave my belongings around.','我的东西常常随手乱放。',-1],['Am relaxed most of the time.','我大部分时间都很放松。',1],['Have difficulty understanding abstract ideas.','我很难理解抽象的概念。',-1],
+ ['Feel comfortable around people.','和别人在一起时我感到自在。',1],['Insult people.','我会冒犯别人。',-1],['Pay attention to details.','我注意细节。',1],['Worry about things.','我容易担心事情。',-1],['Have a vivid imagination.','我的想象力很丰富。',1],
+ ['Keep in the background.','我习惯待在不显眼的位置。',-1],["Sympathize with others' feelings.",'我能体谅别人的感受。',1],['Make a mess of things.','我常把事情弄得一团糟。',-1],['Seldom feel blue.','我很少感到情绪低落。',1],['Am not interested in abstract ideas.','我对抽象的想法不感兴趣。',-1],
+ ['Start conversations.','我会主动开启话题。',1],["Am not interested in other people's problems.",'我对别人的问题不感兴趣。',-1],['Get chores done right away.','我会马上把杂事做完。',1],['Am easily disturbed.','我容易心烦意乱。',-1],['Have excellent ideas.','我常有很好的点子。',1],
+ ['Have little to say.','我没什么话可说。',-1],['Have a soft heart.','我心肠软。',1],['Often forget to put things back in their proper place.','我常忘记把东西放回原处。',-1],['Get upset easily.','我很容易不高兴。',-1],['Do not have a good imagination.','我的想象力不太好。',-1],
+ ['Talk to a lot of different people at parties.','在聚会上我会和很多不同的人交谈。',1],['Am not really interested in others.','我对别人其实不太感兴趣。',-1],['Like order.','我喜欢井井有条。',1],['Change my mood a lot.','我的情绪变化很多。',-1],['Am quick to understand things.','我理解事情很快。',1],
+ ["Don't like to draw attention to myself.",'我不喜欢引人注意。',-1],['Take time out for others.','我愿意花时间帮助别人。',1],['Shirk my duties.','我会逃避自己的责任。',-1],['Have frequent mood swings.','我的情绪经常起伏。',-1],['Use difficult words.','我会使用难词。',1],
+ ["Don't mind being the center of attention.",'我不介意成为关注的焦点。',1],["Feel others' emotions.",'我能感受到别人的情绪。',1],['Follow a schedule.','我按计划行事。',1],['Get irritated easily.','我容易被激怒。',-1],['Spend time reflecting on things.','我会花时间反思事情。',1],
+ ['Am quiet around strangers.','在陌生人面前我很安静。',-1],['Make people feel at ease.','我能让别人感到自在。',1],['Am exacting in my work.','我对工作要求严格。',1],['Often feel blue.','我常感到情绪低落。',-1],['Am full of ideas.','我满脑子都是点子。',1]
+];
+var B5F = ['E','A','C','N','O'];
+var B5NAME = {E:{zh:'外向性',en:'Extraversion'}, A:{zh:'宜人性',en:'Agreeableness'}, C:{zh:'尽责性',en:'Conscientiousness'}, N:{zh:'情绪稳定性',en:'Emotional stability'}, O:{zh:'开放性（想象与思考）',en:'Openness (intellect)'}};
+
+var VALS = [
+  {id:'ach', zh:'成就', en:'Achievement', d:{zh:'用上自己的能力，看到实实在在的成果', en:'Use your abilities and see real results'}},
+  {id:'ind', zh:'独立', en:'Independence', d:{zh:'自己做决定，按自己的方式做事', en:'Make your own decisions, work your own way'}},
+  {id:'rec', zh:'认可', en:'Recognition', d:{zh:'晋升、地位、带领他人的机会', en:'Advancement, status, chances to lead'}},
+  {id:'rel', zh:'人际与意义', en:'Relationships', d:{zh:'和睦的同事、帮助他人、不违背良心', en:'Good coworkers, helping others, a clear conscience'}},
+  {id:'sup', zh:'支持', en:'Support', d:{zh:'公司和上级支持你、公平对待你', en:'A supportive, fair employer and manager'}},
+  {id:'cond', zh:'工作条件', en:'Working conditions', d:{zh:'工作内容多样、环境舒适、节奏合适', en:'Variety, comfortable setting, a pace that suits you'}},
+  {id:'inc', zh:'收入', en:'Income', d:{zh:'收入高、增长空间大', en:'High pay with room to grow'}},
+  {id:'stab', zh:'稳定', en:'Stability', d:{zh:'工作稳定、可预期', en:'Job security and predictability'}}
+];
+var STRS = [
+  {id:'quant', zh:'量化分析', en:'Quantitative analysis', d:{zh:'数学、统计课成绩好；喜欢算清楚', en:'Strong in math and stats; like to work numbers out'}},
+  {id:'writing', zh:'写作', en:'Writing', d:{zh:'文章、报告常被认为写得清楚', en:'Your essays and reports are called clear'}},
+  {id:'persuade', zh:'说服与表达', en:'Persuasion & speaking', d:{zh:'演讲、辩论、拉人入伙做得好', en:'Good at presenting, debating, recruiting people'}},
+  {id:'build', zh:'构建与编程', en:'Building & coding', d:{zh:'能把想法做成能用的东西', en:'You turn ideas into things that work'}},
+  {id:'organize', zh:'组织与细节', en:'Organization & detail', d:{zh:'计划周全、很少出错', en:'Plan well, rarely make mistakes'}},
+  {id:'empathy', zh:'共情与教学', en:'Empathy & teaching', d:{zh:'别人愿意找你倾诉或请教', en:'People come to you to talk or learn'}},
+  {id:'design', zh:'视觉与设计', en:'Visual & design', d:{zh:'审美好，做的东西好看好用', en:'Good taste; what you make looks and works well'}},
+  {id:'hands', zh:'动手实践', en:'Hands-on', d:{zh:'修东西、做硬件、实验操作在行', en:'Good at fixing, hardware, lab work'}}
+];
+var DOMS = [
+  {id:'markets', zh:'金融市场与投资', en:'Financial markets & investing'},
+  {id:'econ', zh:'经济与政策', en:'Economics & policy'},
+  {id:'marketing', zh:'营销与消费者', en:'Marketing & consumers'},
+  {id:'software', zh:'软件与 AI', en:'Software & AI'},
+  {id:'math', zh:'数学与统计', en:'Math & statistics'},
+  {id:'hardware', zh:'硬件与机器人', en:'Hardware & robotics'},
+  {id:'bio', zh:'医疗与生物', en:'Health & biology'},
+  {id:'startup', zh:'创业', en:'Starting a business'}
+];
+
+/* CS + X clusters. Interest codes verified on O*NET OnLine, Dec 2026. */
+function X(o){ return o; }
+var XC = [
+ X({id:'swe', dir:'ai', t:{zh:'软件与 AI 系统工程',en:'Software & AI systems engineering'}, s:{zh:'对照组：CS 的本行',en:'Baseline: CS home turf'},
+   onet:[['15-1252.00','Software Developers','IC'],['15-2051.00','Data Scientists','IC']], w:{I:3,C:2,R:1}, vals:['ach','ind','inc'], str:['build','quant'], dom:['software','math'], b5:{O:1,C:1},
+   fit:{zh:'喜欢解决难题、能长时间专注；开放性和尽责性偏高的人更适合',en:'Enjoy hard problems and long focus; suits higher openness and conscientiousness'},
+   ai:{zh:'入门岗位受冲击最大，是结构性萎缩（见本页前面的分析）',en:'Entry roles hit hardest; a structural squeeze (see above)'},
+   dur:{zh:'系统负责人、AI 与基础设施、安全、对线上系统负责的工程师',en:'System owners, AI & infrastructure, security, engineers accountable for production'},
+   edge:{zh:'这是本行，竞争对象包括最强的 AI 工具',en:'Home turf — you compete with the strongest AI tools'},
+   cred:{zh:'无硬性资质，作品和实习最重要',en:'None required; portfolio and internships matter most'},
+   exp:[{zh:'上线一个有真实用户的项目',en:'Ship a project with real users'},{zh:'参加一次黑客松',en:'Do a hackathon'}]}),
+ X({id:'quant', dir:'fin', t:{zh:'量化研究与交易',en:'Quant research & trading'}, s:{zh:'数学 + 编程 + 市场',en:'Math + code + markets'},
+   onet:[['13-2099.01','Financial Quantitative Analysts','IC']], w:{I:3,C:2,E:1}, vals:['ach','inc','ind'], str:['quant','build'], dom:['math','markets','software'], b5:{C:1,N:1},
+   fit:{zh:'数学强、能承受压力和不确定性、喜欢用数据检验想法',en:'Strong at math, handles pressure and uncertainty, likes testing ideas with data'},
+   ai:{zh:'名额很少、竞争极激烈；AI 加速研究流程，但承担风险、做最终决策的人仍然需要',en:'Very few seats, fierce competition; AI speeds research, but people who take risk and decide remain'},
+   dur:{zh:'投资组合经理、策略与风险负责人',en:'Portfolio managers, strategy and risk owners'},
+   edge:{zh:'编程和统计本身就是门槛，CS 背景直接对口',en:'Coding and statistics are the entry ticket — a direct fit'},
+   cred:{zh:'数学、统计或 CS 硕士、博士常见',en:'Math, stats or CS master’s or PhD is common'},
+   exp:[{zh:'参加一次量化或金融数据比赛',en:'Enter a quant or financial-data competition'},{zh:'修概率论与随机过程',en:'Take probability and stochastic processes'}]}),
+ X({id:'invest', dir:'fin', t:{zh:'投资研究与资产管理',en:'Investment research & asset management'}, s:{zh:'研究公司和市场，决定钱投向哪里',en:'Study companies and markets; decide where money goes'},
+   onet:[['13-2051.00','Financial and Investment Analysts','CEI'],['11-3031.03','Investment Fund Managers','ECI']], w:{C:2,E:2,I:2}, vals:['ach','inc','rec'], str:['quant','writing'], dom:['markets','econ'], b5:{C:1,O:1},
+   fit:{zh:'对公司和市场好奇、愿意大量阅读和写作、能独立下判断',en:'Curious about companies and markets, reads and writes a lot, makes independent calls'},
+   ai:{zh:'初级研究、建模、写报告的暴露度很高；对投资业绩负责、掌握决策权的人更耐久',en:'Junior research, modeling and report-writing are highly exposed; those accountable for returns and holding decisions last longer'},
+   dur:{zh:'基金经理、对投资决策负责的分析师',en:'Fund managers, analysts accountable for investment decisions'},
+   edge:{zh:'能自己写工具处理数据、搭模型，研究效率远高于同行',en:'Build your own data tools and models; research far faster than peers'},
+   cred:{zh:'CFA（特许金融分析师）',en:'CFA (Chartered Financial Analyst)'},
+   exp:[{zh:'加入投资社团，写一份个股研究报告',en:'Join an investment club and write one stock report'},{zh:'参加一次股票推介比赛',en:'Enter a stock-pitch competition'}]}),
+ X({id:'wealth', dir:'fin', t:{zh:'财富管理与理财顾问',en:'Wealth management & financial advising'}, s:{zh:'帮客户管钱，靠信任',en:'Manage clients’ money; built on trust'},
+   onet:[['13-2052.00','Personal Financial Advisors','ECS']], w:{E:3,C:2,S:2}, vals:['rel','inc','ind'], str:['persuade','empathy'], dom:['markets'], b5:{E:1,A:1},
+   fit:{zh:'喜欢和人打交道、值得信任、能长期维护关系',en:'Enjoys people, trustworthy, keeps relationships for years'},
+   ai:{zh:'BLS 预测 2025–35 年仅 +1%；AI 做分析和方案，人负责关系、信任和责任',en:'BLS projects only +1% for 2025–35; AI does analysis and plans, people own relationships, trust and responsibility'},
+   dur:{zh:'有稳定客户群的顾问、服务家庭和高净值客户的规划师',en:'Advisors with a loyal client base; planners for families and high-net-worth clients'},
+   edge:{zh:'能用工具把服务规模化，一个人服务更多客户',en:'Use tools to scale service to many more clients'},
+   cred:{zh:'CFP（注册理财规划师）、SIE 及相关 FINRA 执照',en:'CFP, SIE and related FINRA licenses'},
+   exp:[{zh:'访谈一位理财顾问，了解他们的一天',en:'Interview a financial advisor about their day'},{zh:'修一门个人理财课',en:'Take a personal finance course'}]}),
+ X({id:'ib', dir:'fin', t:{zh:'投行与企业金融',en:'Investment banking & corporate finance'}, s:{zh:'并购、融资、交易',en:'M&A, capital raising, deals'},
+   onet:[['13-2051.00','Financial and Investment Analysts','CEI'],['41-3031.00','Securities, Commodities, and Financial Services Sales Agents','EC']], w:{E:3,C:2,I:1}, vals:['inc','rec','ach'], str:['quant','persuade'], dom:['markets'], b5:{E:1,C:1,N:1},
+   fit:{zh:'抗压、长时间工作也能保持状态、喜欢交易和谈判',en:'Handles pressure and long hours, enjoys deals and negotiation'},
+   ai:{zh:'Revelio：银行业初级岗位自 2022 年收缩，资深岗位在增长；初级分析师的建模和做材料最先被自动化',en:'Revelio: junior banking roles shrinking since 2022 while senior ones grow; junior modeling and deck-building go first'},
+   dur:{zh:'掌握客户关系、主导交易的资深银行家',en:'Senior bankers who own client relationships and lead deals'},
+   edge:{zh:'用 AI 和代码把分析做得又快又准，在初级阶段脱颖而出',en:'Use AI and code to do analysis fast and right, standing out early'},
+   cred:{zh:'SIE、Series 79 等 FINRA 执照',en:'SIE, Series 79 and other FINRA licenses'},
+   exp:[{zh:'申请投行的低年级体验项目或案例比赛',en:'Apply to a bank’s early-insight program or case competition'},{zh:'学财务建模',en:'Learn financial modeling'}]}),
+ X({id:'fintech', dir:'fin', t:{zh:'金融科技产品',en:'Fintech product'}, s:{zh:'把金融服务做成产品',en:'Turn financial services into products'},
+   onet:[['11-3021.00','Computer and Information Systems Managers','CEI'],['13-2051.00','Financial and Investment Analysts','CEI']], w:{E:2,C:2,I:2}, vals:['ach','ind','rec'], str:['build','persuade','organize'], dom:['software','markets'], b5:{O:1,E:1},
+   fit:{zh:'既懂技术又对金融好奇、喜欢协调多方把事情做成',en:'Technical and curious about finance; likes getting many parties to ship'},
+   ai:{zh:'产品负责人需要同时懂技术、业务和监管，这种组合短期内难以替代',en:'Product owners must combine tech, business and regulation — hard to replace soon'},
+   dur:{zh:'对产品结果负责的产品负责人、懂合规的技术负责人',en:'Product owners accountable for outcomes; tech leads who know compliance'},
+   edge:{zh:'CS 优势最明显的方向之一：能和工程、风控、业务三方对话',en:'One of the strongest CS edges: you can talk to engineering, risk and business'},
+   cred:{zh:'无硬性资质；金融知识加分',en:'None required; finance knowledge helps'},
+   exp:[{zh:'做一个小型金融工具（如记账、投资组合追踪）并找真实用户',en:'Build a small finance tool (budgeting, portfolio tracking) with real users'},{zh:'去金融科技公司实习',en:'Intern at a fintech company'}]}),
+ X({id:'risk', dir:'reg', t:{zh:'风险、合规与监管科技',en:'Risk, compliance & regtech'}, s:{zh:'对"不出事"负责',en:'Accountable for nothing going wrong'},
+   onet:[['13-2054.00','Financial Risk Specialists','CIE'],['13-1041.00','Compliance Officers','CE']], w:{C:3,I:2,E:2}, vals:['stab','sup','ach'], str:['organize','quant'], dom:['markets','econ'], b5:{C:1},
+   fit:{zh:'细心、有条理、重视规则和稳定',en:'Careful, organized, values rules and stability'},
+   ai:{zh:'常规检查会被自动化，但监管要求有人签字、为结果负责，这是问责型岗位',en:'Routine checks get automated, but regulators require someone to sign off — an accountability role'},
+   dur:{zh:'首席风险官、合规负责人、模型风险管理',en:'Chief risk officers, compliance heads, model-risk management'},
+   edge:{zh:'能审查和验证 AI 模型本身，这是新兴需求',en:'You can audit and validate AI models themselves — a growing need'},
+   cred:{zh:'FRM（金融风险管理师）',en:'FRM (Financial Risk Manager)'},
+   exp:[{zh:'修一门金融监管或风险管理课',en:'Take a financial regulation or risk course'},{zh:'读一份银行年报里的风险章节',en:'Read the risk section of a bank’s annual report'}]}),
+ X({id:'econ', dir:'econ', t:{zh:'经济研究与政策分析',en:'Economic research & policy'}, s:{zh:'用数据回答"为什么"和"该怎么办"',en:'Use data to answer why, and what to do'},
+   onet:[['19-3011.00','Economists','ICE'],['15-2051.00','Data Scientists','IC']], w:{I:3,C:2,E:1}, vals:['ach','rel','ind'], str:['quant','writing'], dom:['econ','math'], b5:{O:1},
+   fit:{zh:'对社会和经济问题好奇、喜欢严谨推理、能把道理写清楚',en:'Curious about society and the economy, rigorous, writes clearly'},
+   ai:{zh:'经济学家岗位总量小，研究岗多需要硕博；数据处理部分暴露度高；耐久的是提出好问题、判断因果、影响决策',en:'Few economist jobs, research roles often need a graduate degree; data work is exposed; asking good questions, judging causality and shaping decisions last'},
+   dur:{zh:'研究负责人、政策顾问、科技公司的经济学家团队',en:'Research leads, policy advisors, tech-company economics teams'},
+   edge:{zh:'计量加编程是现代经济研究的核心技能，CS 背景直接加分',en:'Econometrics plus coding is the core of modern economics — CS is a direct plus'},
+   cred:{zh:'研究岗位通常需要经济学硕士或博士',en:'Research roles usually need an economics master’s or PhD'},
+   exp:[{zh:'给经济系教授做研究助理',en:'Be a research assistant for an economics professor'},{zh:'用公开数据（如 FRED）写一篇小分析',en:'Write a short analysis using public data such as FRED'}]}),
+ X({id:'growth', dir:'mkt', t:{zh:'增长营销与营销技术',en:'Growth marketing & martech'}, s:{zh:'用数据和产品驱动增长',en:'Drive growth with data and product'},
+   onet:[['11-2021.00','Marketing Managers','EC'],['13-1161.01','Search Marketing Strategists','ECI']], w:{E:3,C:2,A:1,I:1}, vals:['ach','rec','inc'], str:['persuade','design','build'], dom:['marketing','software'], b5:{E:1,O:1},
+   fit:{zh:'对人为什么买东西好奇、喜欢做实验、看数据说话',en:'Curious why people buy, likes experiments, lets data decide'},
+   ai:{zh:'文案、投放执行被大量自动化；对增长指标负责、懂产品和数据的营销负责人更耐久',en:'Copy and ad execution are heavily automated; marketers accountable for growth who know product and data last longer'},
+   dur:{zh:'增长负责人、营销负责人、品牌策略',en:'Growth leads, marketing heads, brand strategy'},
+   edge:{zh:'能自己搭实验、写脚本、分析数据，一个人顶一个小团队',en:'Set up experiments, write scripts, analyze data — one person as a small team'},
+   cred:{zh:'无硬性资质；真实的增长案例最重要',en:'None required; real growth case studies matter most'},
+   exp:[{zh:'帮一个学生组织或小店做一次增长实验并记录数据',en:'Run one growth experiment for a student group or small shop and track the data'},{zh:'参加一次营销案例比赛',en:'Enter a marketing case competition'}]}),
+ X({id:'research', dir:'mkt', t:{zh:'市场研究与消费者洞察',en:'Market research & consumer insight'}, s:{zh:'理解客户想要什么',en:'Understand what customers want'},
+   onet:[['13-1161.00','Market Research Analysts and Marketing Specialists','ECI']], w:{I:2,E:2,C:2,S:1}, vals:['ach','rel'], str:['quant','writing','empathy'], dom:['marketing','econ'], b5:{O:1,A:1},
+   fit:{zh:'好奇、善于倾听、既能看数据也能和人深谈',en:'Curious, a good listener, comfortable with data and deep conversations'},
+   ai:{zh:'问卷设计和数据分析高度可自动化；深度访谈、把洞察变成决策的人更耐久',en:'Survey design and analysis are highly automatable; deep interviews and turning insight into decisions last longer'},
+   dur:{zh:'用户研究负责人、战略洞察',en:'User-research leads, strategic insight'},
+   edge:{zh:'能处理大规模行为数据，把定量和定性结合起来',en:'Handle large behavioral datasets and combine numbers with interviews'},
+   cred:{zh:'无硬性资质',en:'None required'},
+   exp:[{zh:'做 5 次用户访谈，写一页洞察',en:'Do 5 user interviews and write a one-page insight'},{zh:'修统计或调查方法课',en:'Take statistics or survey methods'}]}),
+ X({id:'sales', dir:'mkt', t:{zh:'技术销售与客户成功',en:'Technical sales & customer success'}, s:{zh:'把技术方案讲清楚、卖出去',en:'Explain and sell technical solutions'},
+   onet:[['41-9031.00','Sales Engineers','EC']], w:{E:3,S:2,C:1,R:1}, vals:['inc','rel','rec'], str:['persuade','empathy','build'], dom:['software','hardware'], b5:{E:1,A:1},
+   fit:{zh:'外向、能共情、喜欢解决客户的具体问题',en:'Outgoing, empathetic, likes solving customers’ concrete problems'},
+   ai:{zh:'关系和信任难以替代；AI 让每个人能覆盖更多客户',en:'Relationships and trust are hard to replace; AI lets each person cover more clients'},
+   dur:{zh:'大客户经理、解决方案架构师',en:'Key-account managers, solutions architects'},
+   edge:{zh:'懂技术的人讲技术方案，客户更信任',en:'Customers trust technical people explaining technical solutions'},
+   cred:{zh:'无硬性资质',en:'None required'},
+   exp:[{zh:'做一次产品演示或路演',en:'Give a product demo or pitch'},{zh:'在校园技术支持或初创公司做面向客户的工作',en:'Do customer-facing work in campus IT or a startup'}]}),
+ X({id:'founder', dir:'own', t:{zh:'创业与独立产品',en:'Founding & indie products'}, s:{zh:'做所有者，不只做雇员',en:'Be an owner, not just an employee'},
+   onet:[['11-1011.00','Chief Executives','EC']], w:{E:3,A:1,I:1,C:1}, vals:['ind','ach','inc'], str:['build','persuade'], dom:['startup','software'], b5:{O:1,N:1},
+   fit:{zh:'能承受不确定和失败、主动、自己给自己定目标',en:'Tolerates uncertainty and failure, self-starting, sets own goals'},
+   ai:{zh:'一人公司让门槛大幅下降，但多数尝试会失败；这是"所有者"位置',en:'One-person companies lower the bar sharply, but most attempts fail; this is an owner position'},
+   dur:{zh:'有客户和收入的创始人',en:'Founders with customers and revenue'},
+   edge:{zh:'自己能做出产品，起步成本极低',en:'You can build the product yourself; starting costs are tiny'},
+   cred:{zh:'无',en:'None'},
+   exp:[{zh:'做一个小产品并争取第一笔付费',en:'Ship a small product and get a first payment'},{zh:'参加学校创业课程或孵化器',en:'Join a campus entrepreneurship program or incubator'}]}),
+ X({id:'robo', dir:'robo', t:{zh:'机器人与硬件',en:'Robotics & hardware'}, s:{zh:'让软件在物理世界里动起来',en:'Make software move in the physical world'},
+   onet:[['17-2199.08','Robotics Engineers','RIC'],['17-2061.00','Computer Hardware Engineers','RIC']], w:{R:3,I:2,C:1}, vals:['ach','stab','ind'], str:['hands','build','quant'], dom:['hardware','software'], b5:{C:1},
+   fit:{zh:'喜欢动手、看到实物运转会兴奋',en:'Hands-on; gets excited seeing real things run'},
+   ai:{zh:'受制造、成本和安全认证约束，被自动化得晚',en:'Bound by manufacturing, cost and safety certification, so automated later'},
+   dur:{zh:'机器人系统集成、现场部署、安全认证',en:'Robot system integration, field deployment, safety certification'},
+   edge:{zh:'软硬结合的人才稀缺',en:'People who span software and hardware are scarce'},
+   cred:{zh:'电子或机械工程辅修',en:'EE or mechanical engineering minor'},
+   exp:[{zh:'加入机器人竞赛队',en:'Join a robotics team'},{zh:'做一个能动的硬件小项目',en:'Build a small hardware project that moves'}]}),
+ X({id:'health', dir:'dom', t:{zh:'医疗与生物信息',en:'Health & bioinformatics'}, s:{zh:'用数据和软件推动生命科学',en:'Data and software for life sciences'},
+   onet:[['19-1029.01','Bioinformatics Scientists','ICR'],['15-2041.00','Statisticians','IC']], w:{I:3,S:1,C:1}, vals:['ach','rel','stab'], str:['quant','build'], dom:['bio','math'], b5:{O:1,C:1},
+   fit:{zh:'对生命科学好奇、愿意长期钻研',en:'Curious about life sciences, willing to go deep for years'},
+   ai:{zh:'受监管、出错代价高，需要有人负责；研究流程会被 AI 加速',en:'Regulated and costly to get wrong, so someone must be accountable; AI speeds the research'},
+   dur:{zh:'临床数据负责人、受监管的医疗软件',en:'Clinical data leads, regulated medical software'},
+   edge:{zh:'生物学家缺编程，程序员缺生物，交叉人才稀缺',en:'Biologists lack coding, coders lack biology — crossover people are scarce'},
+   cred:{zh:'常需要硕士或博士',en:'Often needs a master’s or PhD'},
+   exp:[{zh:'给生物或医学院实验室做数据分析',en:'Do data analysis for a biology or medical lab'},{zh:'修生物信息学入门课',en:'Take intro bioinformatics'}]}),
+ X({id:'ux', dir:'pivot', t:{zh:'产品设计与用户体验',en:'Product design & UX'}, s:{zh:'定义产品该是什么样',en:'Define what a product should be'},
+   onet:[['15-1255.00','Web and Digital Interface Designers','IAC']], w:{A:3,I:2,C:1}, vals:['ind','ach','cond'], str:['design','empathy','build'], dom:['software','marketing'], b5:{O:1,A:1},
+   fit:{zh:'有审美、能站在用户角度想问题',en:'Good taste; thinks from the user’s side'},
+   ai:{zh:'界面生成被大量自动化；耐久的是理解用户、定义体验、对产品结果负责',en:'Interface generation is heavily automated; understanding users, defining experience and owning outcomes last'},
+   dur:{zh:'产品设计负责人、设计与产品结合的岗位',en:'Design leads, roles blending design and product'},
+   edge:{zh:'能把设计直接做成可用的原型',en:'You can turn designs into working prototypes'},
+   cred:{zh:'作品集最重要',en:'Portfolio matters most'},
+   exp:[{zh:'重新设计一个你常用的 App 并做用户测试',en:'Redesign an app you use and test it with users'},{zh:'修人机交互课',en:'Take human-computer interaction'}]})
+];
+
+var QS = {
+  ans: function(){ return LS.get('q:ans', {}); },
+  set: function(id, v){ var a = QS.ans(); a[id] = v; LS.set('q:ans', a); }
+};
+var STEPS = [
+  {id:'int', t:{zh:'兴趣',en:'Interests'}, pages:6},
+  {id:'b5', t:{zh:'性格',en:'Personality'}, pages:5},
+  {id:'val', t:{zh:'价值观',en:'Values'}, pages:1},
+  {id:'str', t:{zh:'擅长与领域',en:'Strengths & fields'}, pages:1},
+  {id:'res', t:{zh:'结果',en:'Results'}, pages:1}
+];
+function riasec(){
+  var a = QS.ans(), s = {}, n = 0;
+  RT.forEach(function(t){ var sum = 0, c = 0; for (var k = 1; k <= 8; k++){ var v = a[t + k]; if (v){ sum += v; c++; n++; } } s[t] = c ? sum / c : null; });
+  var complete = n === 48;
+  var code = complete ? RT.slice().sort(function(x, y){ return s[y] - s[x] || RT.indexOf(x) - RT.indexOf(y); }).slice(0, 3).join('') : '';
+  return {s: s, n: n, complete: complete, code: code};
+}
+function big5(){
+  var a = QS.ans(), sums = {E:0,A:0,C:0,N:0,O:0}, cnt = {E:0,A:0,C:0,N:0,O:0}, n = 0;
+  B5I.forEach(function(it, i){ var v = a['b' + (i + 1)]; if (!v) return; var f = B5F[i % 5]; sums[f] += it[2] > 0 ? v : 6 - v; cnt[f]++; n++; });
+  var m = {}; B5F.forEach(function(f){ m[f] = cnt[f] ? sums[f] / cnt[f] : null; });
+  return {m: m, n: n, complete: n === 50};
+}
+function level(v){ return v >= 3.67 ? {zh:'偏高',en:'higher'} : v <= 2.33 ? {zh:'偏低',en:'lower'} : {zh:'中等',en:'middle'}; }
+function stepDone(i){
+  if (i === 0) return riasec().complete;
+  if (i === 1) return big5().complete;
+  if (i === 2) return LS.get('q:vals', []).length >= 3;
+  if (i === 3) return LS.get('q:str', []).length > 0 || Object.keys(LS.get('q:dom', {})).length > 0;
+  return riasec().complete;
+}
+function clamp(x, lo, hi){ return Math.max(lo, Math.min(hi, x)); }
+function nameOf(list, id){ for (var i = 0; i < list.length; i++) if (list[i].id === id) return tr(list[i]); return id; }
+
+function matchAll(){
+  var rs = riasec(), b = big5(), vals = LS.get('q:vals', []), strs = LS.get('q:str', []), dom = LS.get('q:dom', {});
+  var hasDom = Object.keys(dom).length > 0;
+  var W = {int: rs.complete ? .35 : 0, dom: hasDom ? .30 : 0, val: vals.length ? .15 : 0, str: strs.length ? .12 : 0, b5: b.complete ? .08 : 0};
+  var wsum = W.int + W.dom + W.val + W.str + W.b5; if (!wsum) return [];
+  var mean = rs.complete ? RT.reduce(function(acc, t){ return acc + rs.s[t]; }, 0) / 6 : 0;
+  return XC.map(function(c){
+    var why = [], sc = 0;
+    if (W.int){
+      var num = 0, den = 0; for (var t in c.w){ num += c.w[t] * (rs.s[t] - mean); den += c.w[t]; }
+      sc += W.int * clamp(num / den / 1.5, -1, 1);
+      var shared = Object.keys(c.w).filter(function(t){ return c.w[t] >= 2 && rs.code.indexOf(t) >= 0; });
+      if (shared.length) why.push({zh: '兴趣：你的前三型里有 ' + shared.join('、') + '（' + shared.map(function(t){ return RNAME[t].zh; }).join('、') + '）', en: 'Interests: your top three include ' + shared.join(', ') + ' (' + shared.map(function(t){ return RNAME[t].en; }).join(', ') + ')'});
+    }
+    if (W.dom){
+      var ds = 0; c.dom.forEach(function(d){ ds += ((dom[d] || 3) - 3) / 2; }); sc += W.dom * ds / c.dom.length;
+      var hi = c.dom.filter(function(d){ return (dom[d] || 0) >= 4; });
+      if (hi.length) why.push({zh: '领域：你对' + hi.map(function(d){ return nameOf(DOMS, d); }).join('、') + '感兴趣', en: 'Fields: you rated ' + hi.map(function(d){ return nameOf(DOMS, d); }).join(', ') + ' highly'});
+    }
+    if (W.val){
+      var vm = c.vals.filter(function(v){ return vals.indexOf(v) >= 0; }); sc += W.val * vm.length / Math.min(3, vals.length);
+      if (vm.length) why.push({zh: '价值观：看重' + vm.map(function(v){ return nameOf(VALS, v); }).join('、'), en: 'Values: you prioritize ' + vm.map(function(v){ return nameOf(VALS, v); }).join(', ')});
+    }
+    if (W.str){
+      var sm = c.str.filter(function(s){ return strs.indexOf(s) >= 0; }); sc += W.str * sm.length / Math.min(3, c.str.length);
+      if (sm.length) why.push({zh: '擅长：' + sm.map(function(s){ return nameOf(STRS, s); }).join('、'), en: 'Strengths: ' + sm.map(function(s){ return nameOf(STRS, s); }).join(', ')});
+    }
+    if (W.b5){
+      var bs = 0, bn = 0, bh = []; for (var f in c.b5){ bs += c.b5[f] * (b.m[f] - 3) / 2; bn++; if (b.m[f] >= 3.67) bh.push(f); }
+      sc += W.b5 * (bn ? bs / bn : 0);
+      if (bh.length) why.push({zh: '性格：' + bh.map(function(f){ return B5NAME[f].zh; }).join('、') + '偏高', en: 'Personality: higher ' + bh.map(function(f){ return B5NAME[f].en.toLowerCase(); }).join(', ')});
+    }
+    return {c: c, score: sc / wsum, why: why};
+  }).sort(function(x, y){ return y.score - x.score; });
+}
+
+/* ---------- quiz UI ---------- */
+function scaleRow(box, id, num, text, ends){
+  var a = QS.ans();
+  var item = document.createElement('div'); item.className = 'q-item';
+  var q = document.createElement('div'); q.className = 'q-text';
+  var qn = document.createElement('span'); qn.className = 'qn'; qn.textContent = num;
+  q.appendChild(qn); q.appendChild(document.createTextNode(text)); item.appendChild(q);
+  var sc = document.createElement('div'); sc.className = 'scale'; sc.setAttribute('role', 'radiogroup'); sc.setAttribute('aria-label', text);
+  for (var v = 1; v <= 5; v++){
+    var lab = document.createElement('label'), inp = document.createElement('input'), sp = document.createElement('span');
+    inp.type = 'radio'; inp.name = 'q-' + id; inp.value = v; inp.checked = a[id] === v;
+    inp.setAttribute('aria-label', String(v));
+    (function(val){ inp.addEventListener('change', function(){ QS.set(id, val); quizProgress(); renderResult(); }); })(v);
+    sp.textContent = v; lab.appendChild(inp); lab.appendChild(sp); sc.appendChild(lab);
+  }
+  item.appendChild(sc);
+  var e = document.createElement('div'); e.className = 'scale-ends';
+  var e1 = document.createElement('span'); e1.textContent = tr(ends[0]); var e2 = document.createElement('span'); e2.textContent = tr(ends[1]);
+  e.appendChild(e1); e.appendChild(e2); item.appendChild(e);
+  box.appendChild(item);
+}
+function pickGrid(box, list, key, max){
+  var sel = LS.get(key, []);
+  var g = document.createElement('div'); g.className = 'pick-grid';
+  list.forEach(function(it){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'pick';
+    var on = sel.indexOf(it.id) >= 0; b.setAttribute('aria-pressed', String(on));
+    var r = document.createElement('span'); r.className = 'rank'; r.textContent = on ? (max ? String(sel.indexOf(it.id) + 1) : '✓') : '';
+    var t = document.createElement('b'); t.textContent = tr(it);
+    var d = document.createElement('small'); d.textContent = tr(it.d);
+    b.append(r, t, d);
+    b.addEventListener('click', function(){
+      var cur = LS.get(key, []), i = cur.indexOf(it.id);
+      if (i >= 0) cur.splice(i, 1); else { if (max && cur.length >= max) cur.shift(); cur.push(it.id); }
+      LS.set(key, cur); renderQuiz(); renderResult();
+    });
+    g.appendChild(b);
+  });
+  box.appendChild(g);
+}
+function quizProgress(){
+  var rs = riasec(), b = big5();
+  var total = 48 + 50 + 1 + 1, done = rs.n + b.n + (LS.get('q:vals', []).length >= 3 ? 1 : 0) + (stepDone(3) ? 1 : 0);
+  document.getElementById('q-prog').style.width = (done / total * 100) + '%';
+  var tabs = document.querySelectorAll('#q-steps button');
+  tabs.forEach(function(btn, i){ var ok = btn.querySelector('.ok'); if (ok) ok.style.display = stepDone(i) && i < 4 ? 'grid' : 'none'; });
+  var meta = document.getElementById('q-meta');
+  meta.textContent = tr({zh: '已完成 ' + Math.round(done / total * 100) + '%', en: Math.round(done / total * 100) + '% complete'});
+}
+function renderQuiz(){
+  var step = LS.get('q:step', 0), page = LS.get('q:page', 0);
+  var steps = document.getElementById('q-steps'); steps.replaceChildren();
+  STEPS.forEach(function(s, i){
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(i === step));
+    var ok = document.createElement('span'); ok.className = 'ok'; ok.textContent = '✓';
+    b.appendChild(document.createTextNode((i + 1) + '. ' + tr(s.t))); b.appendChild(ok);
+    b.addEventListener('click', function(){ LS.set('q:step', i); LS.set('q:page', 0); renderQuiz(); if (i === 4) document.getElementById('q-result').scrollIntoView({behavior: 'smooth'}); });
+    steps.appendChild(b);
+  });
+  var body = document.getElementById('q-body'); body.replaceChildren();
+  var intro = document.createElement('p'); intro.className = 'lede'; intro.style.margin = '6px 0 0';
+  if (step === 0){
+    intro.textContent = tr({zh:'你有多喜欢做下面这些事？只看喜不喜欢，不用考虑自己会不会做、能挣多少钱。题目内容比较宽泛，凭第一感觉作答即可。', en:'How much would you enjoy doing each activity? Consider only enjoyment — not whether you could do it or what it pays. Items are broad; go with your first reaction.'});
+    body.appendChild(intro);
+    IORDER.slice(page * 8, page * 8 + 8).forEach(function(id, j){ scaleRow(body, id, (page * 8 + j + 1) + '/48', tr(riaItem(id)), [{zh:'1 不喜欢',en:'1 Dislike'},{zh:'5 很喜欢',en:'5 Enjoy'}]); });
+  } else if (step === 1){
+    intro.textContent = tr({zh:'下面的描述有多符合现在的你？按真实情况回答，而不是理想中的自己。', en:'How accurately does each statement describe you now? Answer as you really are, not as you wish to be.'});
+    body.appendChild(intro);
+    B5I.slice(page * 10, page * 10 + 10).forEach(function(it, j){ var n = page * 10 + j + 1; scaleRow(body, 'b' + n, n + '/50', lang() === 'zh' ? it[1] : 'I ' + it[0].charAt(0).toLowerCase() + it[0].slice(1), [{zh:'1 非常不符合',en:'1 Very inaccurate'},{zh:'5 非常符合',en:'5 Very accurate'}]); });
+  } else if (step === 2){
+    intro.textContent = tr({zh:'在一份工作里，你最看重什么？按重要程度依次选 3 项。', en:'What matters most to you in a job? Pick 3, in order of importance.'});
+    body.appendChild(intro); pickGrid(body, VALS, 'q:vals', 3);
+  } else if (step === 3){
+    intro.textContent = tr({zh:'你擅长什么？只勾选有证据支持的（成绩、作品、别人的评价）。', en:'What are you good at? Tick only what you have evidence for (grades, work, others’ feedback).'});
+    body.appendChild(intro); pickGrid(body, STRS, 'q:str', 0);
+    var h = document.createElement('p'); h.className = 'lede'; h.style.margin = '18px 0 0';
+    h.textContent = tr({zh:'你对这些领域有多感兴趣？（这部分是本页自编的补充题，未经标准化，只用于匹配方向。）', en:'How interested are you in these fields? (These are this page’s own supplementary items — not standardized, used only for matching.)'});
+    body.appendChild(h);
+    var dom = LS.get('q:dom', {});
+    DOMS.forEach(function(d, j){
+      var id = 'dom:' + d.id;
+      var a = QS.ans(); if (dom[d.id] && !a[id]){ a[id] = dom[d.id]; LS.set('q:ans', a); }
+      scaleRow(body, id, (j + 1) + '/8', tr(d), [{zh:'1 没兴趣',en:'1 Not at all'},{zh:'5 很感兴趣',en:'5 Very'}]);
+    });
+    body.querySelectorAll('input[type=radio]').forEach(function(inp){
+      if (inp.name.indexOf('q-dom:') !== 0) return;
+      inp.addEventListener('change', function(){ var dd = LS.get('q:dom', {}); dd[inp.name.slice(6)] = +inp.value; LS.set('q:dom', dd); quizProgress(); renderResult(); });
+    });
+  } else {
+    intro.textContent = tr(riasec().complete ? {zh:'结果显示在下方。可以随时回到前面的步骤修改答案，结果会自动更新。', en:'Your results are below. Go back to any step to change answers; results update automatically.'} : {zh:'先完成第 1 步"兴趣"的 48 题，就能看到结果；其他步骤会让匹配更准。', en:'Finish the 48 interest items in step 1 to see results; the other steps sharpen the match.'});
+    body.appendChild(intro);
+  }
+  var prev = document.getElementById('q-prev'), next = document.getElementById('q-next'), pg = document.getElementById('q-page');
+  prev.textContent = tr({zh:'← 上一页', en:'← Back'}); next.textContent = step === 4 ? tr({zh:'查看结果 ↓', en:'See results ↓'}) : tr({zh:'下一页 →', en:'Next →'});
+  prev.disabled = step === 0 && page === 0;
+  pg.textContent = STEPS[step].pages > 1 ? tr({zh:'第 ' + (page + 1) + ' / ' + STEPS[step].pages + ' 页', en:'Page ' + (page + 1) + ' of ' + STEPS[step].pages}) : '';
+  quizProgress();
+}
+function quizMove(dir){
+  var step = LS.get('q:step', 0), page = LS.get('q:page', 0);
+  if (dir > 0 && step === 4){ document.getElementById('q-result').scrollIntoView({behavior: 'smooth'}); return; }
+  page += dir;
+  if (page >= STEPS[step].pages){ step = Math.min(4, step + 1); page = 0; }
+  if (page < 0){ step = Math.max(0, step - 1); page = STEPS[step].pages - 1; }
+  LS.set('q:step', step); LS.set('q:page', page); renderQuiz();
+  var q = document.getElementById('quiz'); var r = q.getBoundingClientRect(); if (r.top < 0) q.scrollIntoView({behavior: 'smooth'});
+}
+document.getElementById('q-prev').addEventListener('click', function(){ quizMove(-1); });
+document.getElementById('q-next').addEventListener('click', function(){ quizMove(1); });
+
+/* ---------- results ---------- */
+function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function figShell(parent, title, sub){
+  var f = el('figure', 'chart'); var cap = el('figcaption');
+  cap.appendChild(el('div', 't', title)); if (sub) cap.appendChild(el('div', 's', sub));
+  f.appendChild(cap); f.appendChild(el('div', 'plot'));
+  var d = el('details', 'tbl'); d.appendChild(el('summary', '', tr({zh:'查看数据表', en:'Show data table'}))); d.appendChild(el('div', 'tbl-body')); f.appendChild(d);
+  parent.appendChild(f); return f;
+}
+function renderResult(){
+  var box = document.getElementById('q-result'); box.replaceChildren();
+  var rs = riasec(); if (!rs.complete) return;
+  var b = big5();
+  var card = el('div', 'card'); card.style.marginTop = '14px';
+  var hd = el('div', 'res-head');
+  hd.appendChild(el('span', 'res-code', rs.code));
+  hd.appendChild(el('span', '', tr({zh:'你的 Holland 兴趣代码（前三型）', en:'Your Holland interest code (top three)'})));
+  card.appendChild(hd);
+  var ul = el('ul', 'tight');
+  rs.code.split('').forEach(function(t){ var li = el('li'); var bb = el('b', '', t + ' ' + tr(RNAME[t]) + '：'); if (lang() === 'en') bb.textContent = t + ' ' + RNAME[t].en + ': '; li.appendChild(bb); li.appendChild(document.createTextNode(tr(RDESC[t]))); ul.appendChild(li); });
+  card.appendChild(ul);
+  var note = el('p', 'src', tr({zh:'看的是六型之间的相对高低，不是绝对分数。这套公有领域题目内容偏窄（比如研究型的题多与生物相关），所以第 4 步的领域兴趣也参与了匹配。', en:'What matters is the relative order of the six types, not absolute scores. These public-domain items are narrow (e.g., Investigative items lean toward biology), so the field ratings in step 4 also feed the match.'}));
+  card.appendChild(note);
+  box.appendChild(card);
+
+  var grid = el('div', 'grid2'); box.appendChild(grid);
+  var f1 = figShell(grid, tr({zh:'兴趣六型得分', en:'Interest scores by type'}), tr({zh:'每型 8 题的平均分，1–5', en:'Average of 8 items per type, 1–5'}));
+  columnChart(f1, {title: {zh:'兴趣六型', en:'RIASEC'}, cats: RT.map(function(t){ return {zh: t + '\n' + RNAME[t].zh, en: t + '\n' + ({R:'Real.',I:'Invest.',A:'Artistic',S:'Social',E:'Enterp.',C:'Conv.'})[t]}; }), catLines: 2,
+    series: [{name: {zh:'平均分', en:'Average'}, color: 'var(--s1)', values: RT.map(function(t){ return +rs.s[t].toFixed(1); })}],
+    min: 0, max: 5, ticks: [0, 1, 2, 3, 4, 5], tickFmt: String, valFmt: function(v){ return v.toFixed(1); }, height: 230});
+  if (b.complete){
+    var f2 = figShell(grid, tr({zh:'大五人格', en:'Big Five'}), tr({zh:'每个维度 10 题的平均分，1–5。没有常模，只看相对量表中点的高低', en:'Average of 10 items each, 1–5. No norms — read relative to the scale midpoint'}));
+    columnChart(f2, {title: {zh:'大五人格', en:'Big Five'}, cats: B5F.map(function(f){ return {zh: B5NAME[f].zh.replace('（想象与思考）', '') + '\n' + level(b.m[f]).zh, en: ({E:'Extrav.',A:'Agree.',C:'Consc.',N:'Stability',O:'Openness'})[f] + '\n' + level(b.m[f]).en}; }), catLines: 2,
+      series: [{name: {zh:'平均分', en:'Average'}, color: 'var(--s1)', values: B5F.map(function(f){ return +b.m[f].toFixed(1); })}],
+      min: 0, max: 5, ticks: [0, 1, 2, 3, 4, 5], tickFmt: String, valFmt: function(v){ return v.toFixed(1); }, height: 230});
+  } else {
+    var c2 = el('div', 'card'); c2.style.marginTop = '16px'; c2.appendChild(el('p', 'lede', tr({zh:'完成第 2 步"性格"后，这里会显示大五人格结果。', en:'Finish step 2 (Personality) to see your Big Five profile here.'}))); grid.appendChild(c2);
+  }
+
+  var mc = el('div', 'card'); mc.style.marginTop = '14px';
+  mc.appendChild(el('b', '', tr({zh:'最匹配的 CS + X 方向', en:'Best-matching CS + X directions'})));
+  var res = matchAll().slice(0, 4);
+  res.forEach(function(r, i){
+    var m = el('div', 'match');
+    var mh = el('div', 'mh'); mh.appendChild(el('b', '', (i + 1) + '. ' + tr(r.c.t)));
+    var pct = Math.round(50 + 50 * r.score); mh.appendChild(el('span', 'score', tr({zh:'匹配度 ', en:'Match '}) + pct));
+    m.appendChild(mh);
+    var mt = el('div', 'meter'); var mi = el('i'); mi.style.width = clamp(pct, 2, 100) + '%'; mt.appendChild(mi); m.appendChild(mt);
+    r.why.forEach(function(w){ m.appendChild(el('p', 'why', '· ' + tr(w))); });
+    m.appendChild(el('p', 'why', tr({zh:'AI 时代：', en:'AI era: '}) + tr(r.c.ai)));
+    var ex = el('ul', 'checklist'); r.c.exp.forEach(function(x, j){ checklistItem(ex, 'xexp:' + r.c.id + j, tr({zh:'这学期试试：', en:'Try this term: '}) + tr(x)); }); m.appendChild(ex);
+    var a = el('a', '', tr({zh:'在职业地图中查看详情 →', en:'See details in the career map →'})); a.href = '#x-' + r.c.id; a.style.fontSize = '13.5px';
+    a.addEventListener('click', function(){ var d = document.getElementById('x-' + r.c.id); if (d) d.open = true; });
+    m.appendChild(a);
+    mc.appendChild(m);
+  });
+  var row = el('div'); row.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin-top:12px';
+  var add = el('button', 'btn primary', tr({zh:'把这些方向加入下方的 90 天规划', en:'Add these to the 90-day planner below'})); add.type = 'button';
+  add.addEventListener('click', function(){ var d = LS.get('dirs', []); res.forEach(function(r){ if (d.indexOf(r.c.dir) < 0) d.push(r.c.dir); }); LS.set('dirs', d); renderPlanner(); document.getElementById('planner').scrollIntoView({behavior: 'smooth'}); });
+  var reset = el('button', 'btn', tr({zh:'清空答案，重新测评', en:'Clear answers and retake'})); reset.type = 'button';
+  reset.addEventListener('click', function(){ if (!confirm(tr({zh:'确定清空所有测评答案吗？', en:'Clear all assessment answers?'}))) return; ['q:ans','q:vals','q:str','q:dom','q:step','q:page'].forEach(function(k){ try { localStorage.removeItem('aics:' + k); } catch(e){} }); renderQuiz(); renderResult(); document.getElementById('quiz').scrollIntoView({behavior: 'smooth'}); });
+  row.append(add, reset); mc.appendChild(row);
+  mc.appendChild(el('p', 'src', tr({zh:'仅用于启发，不是诊断。匹配度是本页按兴趣、领域、价值观、擅长、性格加权计算的相对分数。探索期的结果会变，建议每年重测一次，并和真实的实验经历对照着看。', en:'For reflection, not diagnosis. The match is this page’s weighted, relative score across interests, fields, values, strengths and personality. Results shift during exploration; retake yearly and compare with what your real experiments taught you.'})));
+  box.appendChild(mc);
+}
+
+/* ---------- CS+X map ---------- */
+function renderXmap(){
+  var box = document.getElementById('xmap'); box.replaceChildren();
+  XC.forEach(function(c){
+    var d = el('details', 'xcard'); d.id = 'x-' + c.id;
+    var s = el('summary');
+    s.appendChild(el('span', 'chev', '▸'));
+    var tt = el('div'); tt.appendChild(el('div', 'xt', tr(c.t))); tt.appendChild(el('div', 'xs', tr(c.s))); s.appendChild(tt);
+    var codes = el('div', 'codes'); var seen = {};
+    c.onet.forEach(function(o){ if (!seen[o[2]]){ seen[o[2]] = 1; codes.appendChild(el('span', 'code', o[2])); } }); s.appendChild(codes);
+    d.appendChild(s);
+    var body = el('dl', 'xb');
+    function row(k, v){ body.appendChild(el('dt', '', tr(k))); var dd = el('dd'); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); body.appendChild(dd); }
+    var links = el('span');
+    c.onet.forEach(function(o, i){ if (i) links.appendChild(document.createTextNode(' · ')); var a = el('a', '', o[1] + ' (' + o[2] + ')'); a.href = 'https://www.onetonline.org/link/summary/' + o[0]; a.target = '_blank'; a.rel = 'noopener'; links.appendChild(a); });
+    row({zh:'参考的 O*NET 职业', en:'O*NET reference occupations'}, links);
+    row({zh:'适合的人', en:'Who it suits'}, tr(c.fit));
+    row({zh:'AI 时代', en:'AI era'}, tr(c.ai));
+    row({zh:'更耐久的岗位', en:'More durable roles'}, tr(c.dur));
+    row({zh:'CS 带来的优势', en:'What CS adds'}, tr(c.edge));
+    row({zh:'相关资质', en:'Credentials'}, tr(c.cred));
+    var ex = el('ul', 'tight'); c.exp.forEach(function(x){ ex.appendChild(el('li', '', tr(x))); });
+    row({zh:'这学期可以做的实验', en:'Experiments this term'}, ex);
+    d.appendChild(body);
+    box.appendChild(d);
+  });
+}
+
 /* ---------- render ---------- */
-function renderAll(){ hideTip(); charts(); renderPlanner(); renderDirTable(); renderRoadmap(); }
+function renderAll(){ hideTip(); charts(); renderQuiz(); renderResult(); renderXmap(); renderPlanner(); renderDirTable(); renderRoadmap(); }
 var initial = LS.get('lang', null) || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
 var lastW = 0, rt = null;
 window.addEventListener('resize', function(){
   var w = document.querySelector('.plot').clientWidth;
   if (Math.abs(w - lastW) < 8) return; lastW = w;
-  clearTimeout(rt); rt = setTimeout(function(){ hideTip(); charts(); }, 120);
+  clearTimeout(rt); rt = setTimeout(function(){ hideTip(); charts(); renderResult(); }, 120);
 });
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ charts(); });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ charts(); renderResult(); });
 setLang(initial);
 lastW = document.querySelector('.plot').clientWidth;
 })();
